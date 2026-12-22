@@ -1,0 +1,11 @@
+# Excecoes a incluir no lexico final (uma por linha, a-z e ç, minimo 2 letras).
+aqueloutro
+nalguns
+novecentas
+octogentesimo
+octupla
+quatrocentas
+setecentas
+setupla
+undecimas
+vossencia

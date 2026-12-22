@@ -1,0 +1,12 @@
+*.dll
+*.assets
+bin/
+obj/
+/artefatos/
+/dados/
+lexico/abertos/fontes/
+lexico/abertos/auxiliares/
+__pycache__/
+*.pyc
+*.log
+lexico/abertos/resumo_montagem.json

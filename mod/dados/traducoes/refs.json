@@ -1,0 +1,1093 @@
+{
+  "1_TheFirstChallenge": {
+    "Name": "O Primeiro Desafio",
+    "BoardDescription": "É só o primeiro mesmo"
+  },
+  "2_StarterForTen": {
+    "Name": "Começando com Dez",
+    "BoardDescription": "Comece com 4 peças de 10 pontos no tabuleiro"
+  },
+  "3_TheMini": {
+    "Name": "O Primeiro Desafio",
+    "BoardDescription": "O tabuleiro é minúsculo"
+  },
+  "4_LairOfTheDragon": {
+    "Name": "O Covil do Dragão",
+    "BoardDescription": "Enfrente o dragão em todas as rodadas"
+  },
+  "5_ChompChompChomp": {
+    "Name": "Nhac Nhac Nhac",
+    "BoardDescription": "Comece com um par de dentaduras que não podem ser vendidas"
+  },
+  "6_BossRushRush": {
+    "Name": "Corrida de Chefes",
+    "BoardDescription": "Enfrente Chefes rapidamente"
+  },
+  "800lbGorilla": {
+    "Name": "Gorila Gigante"
+  },
+  "AdNauseam": {
+    "Name": "Ad Nauseam"
+  },
+  "Agemo": {
+    "Name": "Agemo"
+  },
+  "AllIn": {
+    "Name": "Tudo ou Nada"
+  },
+  "AlphaMon": {
+    "Name": "AlfaMon"
+  },
+  "AlphabetSoup": {
+    "Name": "Sopa de Letrinhas"
+  },
+  "Apprentice": {
+    "Name": "Aprendiz",
+    "Description": "4 bloqueios aleatórios adicionados ao tabuleiro"
+  },
+  "ArchitectsNotebook": {
+    "Name": "Caderno do Arquiteto"
+  },
+  "Axomamma": {
+    "Name": "Axomama"
+  },
+  "BadAssFractal": {
+    "Name": "Fractal Insano"
+  },
+  "Badb": {
+    "Name": "Badb"
+  },
+  "BadgeSash": {
+    "Name": "Faixa de Insígnias"
+  },
+  "Balance": {
+    "OverrideToolTip": "Pontos e Multi passam a valer o menor dos dois"
+  },
+  "BingoCard": {
+    "Name": "Cartela de Bingo"
+  },
+  "BingoChat": {
+    "ChatText": "Bingo!!!"
+  },
+  "Blender": {
+    "Name": "Liquidificador"
+  },
+  "BlingDraw": {
+    "OverrideToolTip": "Sempre pegue peças carimbadas primeiro"
+  },
+  "BluePrintBaseTileMultiplier": {
+    "Name": "Multi Base das Peças",
+    "ToolTip": "+1 Multi base das peças"
+  },
+  "BluePrintBoonFrameSpot": {
+    "Name": "Espaço de Dádiva",
+    "ToolTip": "+1 espaço de dádiva"
+  },
+  "BluePrintBoonShopSpot": {
+    "Name": "Dádiva na Loja",
+    "ToolTip": "+1 espaço de dádiva na loja"
+  },
+  "BluePrintEpicItemLikelihood": {
+    "Name": "Chance de Item Épico",
+    "ToolTip": "Maior chance de itens épicos aparecerem na loja"
+  },
+  "BluePrintExtraBluePrintPurchases": {
+    "Name": "Compras Extras de Projeto",
+    "ToolTip": "Compre um projeto extra em cada loja"
+  },
+  "BluePrintGoldenBoonLikelihood": {
+    "Name": "Chance de Dádiva Dourada",
+    "ToolTip": "Maior chance de conseguir uma dádiva dourada"
+  },
+  "BluePrintHonoredRelicLikelihood": {
+    "Name": "Chance de Relíquia Honrada",
+    "ToolTip": "Aumenta a chance de conseguir relíquias honradas"
+  },
+  "BluePrintHyperbolicExclamationMarks": {
+    "Name": "Exclamações Hiperbólicas",
+    "ToolTip": "Jogue quantos ! quiser depois de uma palavra"
+  },
+  "BluePrintImprovedInterestRates": {
+    "Name": "Juros Melhorados",
+    "ToolTip": "+10% de juros"
+  },
+  "BluePrintIncreasedPrizeAmounts": {
+    "Name": "Prêmios Maiores",
+    "ToolTip": "+25% nos prêmios"
+  },
+  "BluePrintNoDuplicateProtection": {
+    "Name": "Sem Proteção de Duplicatas",
+    "ToolTip": "Sem proteção contra duplicatas"
+  },
+  "BluePrintNoMaximumLimits": {
+    "Name": "Limites Dobrados",
+    "ToolTip": "Dobra os limites máximos"
+  },
+  "BluePrintQuartersBadge": {
+    "BadgeName": "Quartos de Projeto"
+  },
+  "BluePrintRackSize": {
+    "Name": "Tamanho do Suporte",
+    "ToolTip": "+1 tamanho do suporte"
+  },
+  "BluePrintRareItemLikelihood": {
+    "Name": "Chance de Item Raro",
+    "ToolTip": "Maior chance de itens raros aparecerem na loja"
+  },
+  "BluePrintRelicFrameSpot": {
+    "Name": "Espaço de Relíquia",
+    "ToolTip": "+1 espaço de relíquia"
+  },
+  "BluePrintRelicShopSpot": {
+    "Name": "Relíquia na Loja",
+    "ToolTip": "+1 espaço de relíquia na loja"
+  },
+  "BluePrintRerollStartingCost": {
+    "Name": "Custo Inicial de Renovar",
+    "ToolTip": "-2 no custo de renovar"
+  },
+  "BluePrintShopPriceDiscount": {
+    "Name": "Desconto na Loja",
+    "ToolTip": "Reduz os preços da loja"
+  },
+  "BluePrintStartingDiscards": {
+    "Name": "Descartes Iniciais",
+    "ToolTip": "+1 Descarte"
+  },
+  "BluePrintStartingTurns": {
+    "Name": "Turnos Iniciais",
+    "ToolTip": "+1 Turno"
+  },
+  "BluePrintTilesSixthSense": {
+    "Name": "Sexto Sentido das Peças",
+    "ToolTip": "Veja as peças do saco em ordem"
+  },
+  "BluePrintUncommonItemLikelihood": {
+    "Name": "Chance de Item Incomum",
+    "ToolTip": "Maior chance de itens incomuns"
+  },
+  "BluePrintVowellsEqualsConsonants": {
+    "Name": "Vogais e Consoantes Iguais",
+    "ToolTip": "Sempre pegue uma mão equilibrada de vogais e consoantes"
+  },
+  "Boar": {
+    "Name": "O Javali",
+    "ToolTip": "Bloqueios aleatórios"
+  },
+  "Bronze Thumb": {
+    "Name": "Polegar de Bronze"
+  },
+  "BullDog": {
+    "Name": "O Buldogue",
+    "ToolTip": "Peças de 1 ponto ficam desativadas"
+  },
+  "Bullseye": {
+    "Name": "Na Mosca"
+  },
+  "BullyDarts": {
+    "Name": "Alvo de Dardos"
+  },
+  "BuyATileBox": {
+    "Name": "Comprar Caixa de Peças"
+  },
+  "BuzzEnergy": {
+    "Name": "Energético",
+    "OverrideToolTip": "+4 Descartes, -1 tamanho do suporte"
+  },
+  "Candle": {
+    "Name": "Vela"
+  },
+  "Capitalism": {
+    "Name": "Capitalismo"
+  },
+  "CashCow": {
+    "Name": "Vaca Leiteira"
+  },
+  "CelticCross": {
+    "Name": "Cruz Celta"
+  },
+  "Cerberus": {
+    "Name": "O Cérbero",
+    "ToolTip": "Bem-vindo ao labirinto"
+  },
+  "Chakras": {
+    "OverrideToolTip": "Peças ativam adesivos em casas adjacentes"
+  },
+  "Checklist": {
+    "Name": "Lista de Tarefas"
+  },
+  "ChoseABluePrint": {
+    "Name": "Escolher um Projeto",
+    "OverrideToolTip": "Escolha uma melhoria para o resto do torneio"
+  },
+  "Chrysus": {
+    "Name": "Criso"
+  },
+  "Cizin": {
+    "Name": "Cizin"
+  },
+  "Clone": {
+    "Name": "Clone"
+  },
+  "CoinFlip": {
+    "Name": "Cara ou Coroa"
+  },
+  "ComedyAndTragedy": {
+    "Name": "Comédia e Tragédia"
+  },
+  "Continuity": {
+    "Name": "Consoância",
+    "OverrideLetterDescription": "consoante"
+  },
+  "CopyCat": {
+    "Name": "Gato Imitador"
+  },
+  "CopyPaste": {
+    "Name": "Copiar e Colar"
+  },
+  "CountYourBlessings": {
+    "Name": "Conte Suas Bênçãos"
+  },
+  "Crab": {
+    "Name": "O Caranguejo",
+    "ToolTip": "Bloqueia perto da posição inicial"
+  },
+  "CrackedMirror": {
+    "Name": "Espelho Rachado"
+  },
+  "Crocodile": {
+    "Name": "O Crocodilo",
+    "ToolTip": "As metas são maiores"
+  },
+  "CrossFire": {
+    "Name": "Fogo Cruzado"
+  },
+  "CrossWord": {
+    "Name": "Palavras Cruzadas"
+  },
+  "Crystal Thumb": {
+    "Name": "Polegar de Cristal"
+  },
+  "DaBomb": {
+    "Name": "A Bomba"
+  },
+  "Dazhbog": {
+    "Name": "Dazhbog"
+  },
+  "DeltaMon": {
+    "Name": "DeltaMon"
+  },
+  "Dentures": {
+    "Name": "Dentadura"
+  },
+  "DoubleVision": {
+    "Name": "Visão Dupla",
+    "OverrideToolTip": "Carimbos ativam duas vezes"
+  },
+  "DoublerBadge": {
+    "BadgeName": "Dobrador",
+    "ToolTip": "Dobra seus pontos a cada turno"
+  },
+  "Dragon": {
+    "Name": "O Dragão",
+    "ToolTip": "Cada peça perde 1 ponto por turno"
+  },
+  "Eagle": {
+    "Name": "A Águia",
+    "ToolTip": "Todas as vogais ficam desativadas"
+  },
+  "Early Bird": {
+    "Name": "Madrugador"
+  },
+  "EeeponentialGrowth": {
+    "Name": "Crescimento Eeeponencial"
+  },
+  "Egg": {
+    "Name": "Ovo"
+  },
+  "Elephant": {
+    "Name": "O Elefante",
+    "ToolTip": "Não pode jogar mais de 4 peças"
+  },
+  "Emperor": {
+    "Name": "Imperador",
+    "Description": "-1 espaço de relíquia"
+  },
+  "Encarta": {
+    "Name": "Encarta",
+    "OverrideLetterDescription": "letra"
+  },
+  "EncyclopediaA-D": {
+    "Name": "Enciclopédia A-D"
+  },
+  "EncyclopediaE-H": {
+    "Name": "Enciclopédia E-H"
+  },
+  "EncyclopediaI-M": {
+    "Name": "Enciclopédia I-M"
+  },
+  "EncyclopediaN-R": {
+    "Name": "Enciclopédia N-R"
+  },
+  "EncyclopediaS-Z": {
+    "Name": "Enciclopédia S-Z"
+  },
+  "Enki": {
+    "Name": "Enki"
+  },
+  "Epsilonphobia": {
+    "Name": "Épsilonfobia"
+  },
+  "Escalator": {
+    "Name": "Escada Rolante"
+  },
+  "Eshu": {
+    "Name": "Exu"
+  },
+  "EveryWhichWay": {
+    "OverrideToolTip": "Adesivos de Mão Única funcionam nas duas direções"
+  },
+  "ExtendableArm": {
+    "Name": "Braço Extensível",
+    "OverrideToolTip": "Você pode colocar peças a até 1 casa de distância de outras peças"
+  },
+  "ExtraTime": {
+    "Name": "Prorrogação",
+    "OverrideToolTip": "+2 Turnos"
+  },
+  "Fertiliser": {
+    "OverrideToolTip": "Adesivos de Crescimento e Flor crescem duas vezes mais rápido"
+  },
+  "FidgetSpinner": {
+    "Name": "Pião de Dedo"
+  },
+  "Five!": {
+    "Name": "Cinco!"
+  },
+  "Flower": {
+    "DisplayName": "Flor"
+  },
+  "FreePass": {
+    "OverrideToolTip": "A primeira dádiva comprada em cada loja é grátis"
+  },
+  "FreebieBadge": {
+    "BadgeName": "Brinde",
+    "ToolTip": "Ganhe algo de graça"
+  },
+  "Gaia": {
+    "Name": "Gaia"
+  },
+  "Gecko": {
+    "Name": "A Lagartixa",
+    "ToolTip": "Sem descartes"
+  },
+  "GiftHorse": {
+    "Name": "Cavalo Dado",
+    "OverrideToolTip": "Você pode ficar com até $30 de dívida"
+  },
+  "Giraffe": {
+    "Name": "A Girafa",
+    "ToolTip": "Adesivos ficam desativados"
+  },
+  "Goat": {
+    "Name": "O Bode",
+    "ToolTip": "Cada peça jogada perde 1 ponto"
+  },
+  "Gold Thumb": {
+    "Name": "Polegar de Ouro"
+  },
+  "Graffiti": {
+    "Name": "Grafite",
+    "OverrideToolTip": "Adesivos se agrupam ao redor do centro"
+  },
+  "HammerAndChisel": {
+    "Name": "Martelo e Cinzel"
+  },
+  "Hedgehog": {
+    "Name": "O Ouriço",
+    "ToolTip": "Multi base das peças reduzido para 1"
+  },
+  "Hel": {
+    "Name": "Hel"
+  },
+  "HellBent": {
+    "Name": "Fúria Total"
+  },
+  "HelpingHands": {
+    "OverrideToolTip": "Peças de Mão ganham +0,5x para cada outra peça de Mão no suporte"
+  },
+  "Hieroglyphics": {
+    "Name": "Hieróglifos"
+  },
+  "Hive": {
+    "Name": "Colmeia"
+  },
+  "HoleInOne": {
+    "Name": "De Primeira"
+  },
+  "Homados": {
+    "Name": "Homados"
+  },
+  "HonourCash": {
+    "Name": "Membro do Dote Estimado"
+  },
+  "HonourDiscards": {
+    "Name": "Marca da Retirada Honrosa"
+  },
+  "HonourMulti": {
+    "Name": "Antiga Ordem dos Tempos e Produtos"
+  },
+  "HonourMultiMulti": {
+    "Name": "Ordem Meritória da Multiplicação Soberba"
+  },
+  "HonourNoSell": {
+    "Name": "Invendável"
+  },
+  "HonourPoints": {
+    "Name": "Companheiro dos Pontos Gloriosos"
+  },
+  "HonourRack": {
+    "Name": "Comandante do Suporte Alongado"
+  },
+  "HonourTrigger": {
+    "Name": "Cavaleiro da Execução Repetitiva"
+  },
+  "HonourTurns": {
+    "Name": "Oficial da Ordem dos Guardiões de Turnos"
+  },
+  "HorizontalPincer": {
+    "DisplayName": "Pinça"
+  },
+  "Horus": {
+    "Name": "Hórus"
+  },
+  "Humming Bird": {
+    "Name": "O Beija-Flor",
+    "ToolTip": "Perca $1 por palavra jogada"
+  },
+  "HyperCube": {
+    "Name": "Hipercubo"
+  },
+  "IncomeBadge": {
+    "BadgeName": "Renda"
+  },
+  "InnerEye": {
+    "OverrideToolTip": "A maior palavra dentro de cada palavra formada também ativa"
+  },
+  "Inti": {
+    "Name": "Inti"
+  },
+  "Ixchel": {
+    "Name": "Ixchel"
+  },
+  "JackDaw": {
+    "Name": "A Gralha",
+    "ToolTip": "Bloqueia uma linha do tabuleiro"
+  },
+  "Journeyman": {
+    "Name": "Veterano",
+    "Description": "Metas sobem mais rápido"
+  },
+  "JustInTime": {
+    "Name": "Na Hora H"
+  },
+  "Kapow": {
+    "Name": "Cabum!"
+  },
+  "Ki": {
+    "Name": "Ki"
+  },
+  "Knight": {
+    "Name": "Cavaleiro",
+    "Description": "Metas iniciais mais altas"
+  },
+  "Koala": {
+    "Name": "O Coala",
+    "ToolTip": "Após cada turno, descarte todas as peças do suporte"
+  },
+  "Leech": {
+    "Name": "Sanguessuga"
+  },
+  "LoneStar": {
+    "Name": "Estrela Solitária"
+  },
+  "Lord": {
+    "Name": "Lorde",
+    "Description": "Mais 4 bloqueios aleatórios"
+  },
+  "LuckyDice": {
+    "Name": "Dado da Sorte"
+  },
+  "LuckyWheel": {
+    "Name": "Roda da Sorte"
+  },
+  "Lugus": {
+    "Name": "Lugus"
+  },
+  "MagicMoneyTree": {
+    "Name": "Árvore de Dinheiro"
+  },
+  "MagicSpelling": {
+    "Name": "Soletração Mágica"
+  },
+  "MailBag": {
+    "Name": "Mala Postal"
+  },
+  "Manacles": {
+    "Name": "Algemas",
+    "OverrideToolTip": "+3 Turnos, -3 Descartes"
+  },
+  "Master": {
+    "Name": "Mestre",
+    "Description": "Sem prêmio por medalhas de bronze"
+  },
+  "MegaTest": {
+    "Name": "Megateste",
+    "BoardDescription": "+1 Turno"
+  },
+  "Mininalism": {
+    "Name": "Minimalismo"
+  },
+  "Mitosis": {
+    "Name": "Mitose",
+    "OverrideToolTip": "Dobra todo ganho de insígnias"
+  },
+  "Moccus": {
+    "Name": "Moccus"
+  },
+  "Mouse": {
+    "Name": "O Camundongo",
+    "ToolTip": "Peças com 10 ou mais pontos ficam desativadas"
+  },
+  "MrShopOld": {
+    "Name": "Sr. Loja",
+    "ToolTip": "Vende coisas para você"
+  },
+  "MultiBadge": {
+    "BadgeName": "Multi"
+  },
+  "Novice": {
+    "Name": "Novato"
+  },
+  "NumberWang": {
+    "Name": "Número Maluco!"
+  },
+  "Nusku": {
+    "Name": "Nusku"
+  },
+  "OldFashioned": {
+    "OverrideToolTip": "Peças reutilizadas reativam totalmente (carimbos, adesivos e relíquias ativam de novo)"
+  },
+  "OmegaMon": {
+    "Name": "ÔmegaMon"
+  },
+  "One!": {
+    "Name": "Um!"
+  },
+  "OneAndOne": {
+    "Name": "Dose Dupla"
+  },
+  "OneMansTrash": {
+    "Name": "Lixo ou Luxo"
+  },
+  "OvergrownTerrarium": {
+    "Name": "Terrário Exuberante"
+  },
+  "PaintByNumbers": {
+    "Name": "Pintura por Números"
+  },
+  "Pangram": {
+    "Name": "Pangrama"
+  },
+  "Parsimony": {
+    "Name": "Parcimônia"
+  },
+  "Patchwork": {
+    "Name": "Colcha de Retalhos"
+  },
+  "PennyBlack": {
+    "Name": "Selo Negro"
+  },
+  "PerfectDraw": {
+    "OverrideToolTip": "Sempre pegue uma mão equilibrada de vogais e consoantes"
+  },
+  "PetalE": {
+    "DisplayName": "Pétala"
+  },
+  "PetalN": {
+    "DisplayName": "Pétala"
+  },
+  "PetalNE": {
+    "DisplayName": "Pétala"
+  },
+  "PetalNW": {
+    "DisplayName": "Pétala"
+  },
+  "PetalS": {
+    "DisplayName": "Pétala"
+  },
+  "PetalSE": {
+    "DisplayName": "Pétala"
+  },
+  "PetalSW": {
+    "DisplayName": "Pétala"
+  },
+  "PetalW": {
+    "DisplayName": "Pétala"
+  },
+  "PhiMon": {
+    "Name": "FiMon"
+  },
+  "Philateist": {
+    "Name": "Filatelista"
+  },
+  "PincerDownArrow": {
+    "DisplayName": "Seta"
+  },
+  "PincerLeftArrow": {
+    "DisplayName": "Seta"
+  },
+  "PincerRightArrow": {
+    "DisplayName": "Seta"
+  },
+  "PincerUpArrow": {
+    "DisplayName": "Seta"
+  },
+  "PocketMoney": {
+    "Name": "Mesada",
+    "OverrideToolTip": "+1 Dinheiro por turno"
+  },
+  "PointsBadge": {
+    "BadgeName": "Pontos"
+  },
+  "Polytheism": {
+    "Name": "Politeísmo",
+    "OverrideToolTip": "Dádivas ganham um alvo extra"
+  },
+  "PortableStar": {
+    "OverrideToolTip": "Você pode começar em qualquer lugar"
+  },
+  "Recycling": {
+    "Name": "Reciclagem",
+    "OverrideToolTip": "+3 Descartes"
+  },
+  "Reliquary": {
+    "Name": "Relicário"
+  },
+  "Rent": {
+    "Name": "Aluguel"
+  },
+  "RerollsBadge": {
+    "BadgeName": "Renovar Grátis",
+    "ToolTip": "Renovações grátis na loja"
+  },
+  "ReverseEngineering": {
+    "Name": "Engenharia Reversa"
+  },
+  "Rhino": {
+    "Name": "O Rinoceronte",
+    "ToolTip": "Sem palavras de 2 letras"
+  },
+  "SandCastle": {
+    "Name": "Castelo de Areia"
+  },
+  "SandTimer": {
+    "Name": "Ampulheta"
+  },
+  "Saturn": {
+    "Name": "Saturno"
+  },
+  "Scorpion": {
+    "Name": "O Escorpião",
+    "ToolTip": "-1 tamanho do suporte"
+  },
+  "Seasonality": {
+    "Name": "Sazonalidade"
+  },
+  "Serpent": {
+    "Name": "A Serpente",
+    "ToolTip": "Meta ainda maior"
+  },
+  "SideToSide": {
+    "Name": "Lado a Lado"
+  },
+  "Silver Thumb": {
+    "Name": "Polegar de Prata"
+  },
+  "SilverLining": {
+    "Name": "Borda Prateada"
+  },
+  "Simplicity": {
+    "Name": "Simplicidade"
+  },
+  "Singularity": {
+    "Name": "Singularidade"
+  },
+  "Skoll": {
+    "Name": "Skoll"
+  },
+  "SleepyHead": {
+    "Name": "Dorminhoco"
+  },
+  "SlotMachine": {
+    "Name": "Caça-Níquel"
+  },
+  "Sloth": {
+    "Name": "A Preguiça",
+    "ToolTip": "-1 Turno"
+  },
+  "Smeagle": {
+    "Name": "Smeagle",
+    "ToolTip": "Odeia letras"
+  },
+  "SnowBall": {
+    "Name": "Bola de Neve",
+    "LetterDescription": "letra fechada"
+  },
+  "SnowMan": {
+    "Name": "Boneco de Neve"
+  },
+  "SocialSecurity": {
+    "Name": "Previdência"
+  },
+  "Sproutling": {
+    "Name": "Brotinho"
+  },
+  "SquareBluePrintQuarters": {
+    "DisplayName": "Quartos de Projeto"
+  },
+  "SquareCash": {
+    "DisplayName": "Dinheiro"
+  },
+  "SquareChequered": {
+    "DisplayName": "Quadriculado"
+  },
+  "SquareGrowth": {
+    "DisplayName": "Crescimento"
+  },
+  "SquareMultiplier": {
+    "DisplayName": "Multi"
+  },
+  "SquareOneWay": {
+    "DisplayName": "Mão Única"
+  },
+  "SquarePoints": {
+    "DisplayName": "Pontos"
+  },
+  "SquareRainbow": {
+    "DisplayName": "Arco-Íris"
+  },
+  "SquareStart": {
+    "DisplayName": "Início"
+  },
+  "SquaresWithinSquares": {
+    "Name": "Quadrado no Quadrado"
+  },
+  "Squirrel": {
+    "Name": "O Esquilo",
+    "ToolTip": "Deve jogar pelo menos 4 peças"
+  },
+  "StampBlocker": {
+    "DisplayName": "Bloqueio"
+  },
+  "StampCash": {
+    "DisplayName": "Dinheiro"
+  },
+  "StampCrossFire": {
+    "DisplayName": "Fogo Cruzado"
+  },
+  "StampCursed": {
+    "DisplayName": "Amaldiçoada"
+  },
+  "StampFist": {
+    "DisplayName": "Punho"
+  },
+  "StampHand": {
+    "DisplayName": "Mão"
+  },
+  "StampMultiplier": {
+    "DisplayName": "Multi"
+  },
+  "StampPoints": {
+    "DisplayName": "Pontos"
+  },
+  "StampRiveted": {
+    "DisplayName": "Rebitada"
+  },
+  "StampSuperCash": {
+    "DisplayName": "Super Dinheiro"
+  },
+  "StampSuperMulti": {
+    "DisplayName": "Super Multi"
+  },
+  "StampSuperPoints": {
+    "DisplayName": "Super Pontos"
+  },
+  "StampTrigger": {
+    "DisplayName": "Reativação"
+  },
+  "StampWelder": {
+    "DisplayName": "Soldador"
+  },
+  "StickerSuperCash": {
+    "DisplayName": "Super Dinheiro"
+  },
+  "StickerSuperMulti": {
+    "DisplayName": "Super Multi"
+  },
+  "StickerSuperPoints": {
+    "DisplayName": "Super Pontos"
+  },
+  "StickerTurns": {
+    "DisplayName": "Turnos"
+  },
+  "Stretching": {
+    "Name": "Alongamento",
+    "OverrideToolTip": "+1 tamanho do suporte"
+  },
+  "SwearJar": {
+    "Name": "Pote do Palavrão"
+  },
+  "Tarsier": {
+    "Name": "O Társio",
+    "ToolTip": "Carimbos não funcionam"
+  },
+  "TaxMan": {
+    "Name": "Cobrador"
+  },
+  "TearUpTheRules": {
+    "OverrideToolTip": "Jogue várias palavras por turno"
+  },
+  "Telescope": {
+    "Name": "Telescópio",
+    "OverrideToolTip": "Aumenta o alcance de peças reativadoras em 1"
+  },
+  "Ten!": {
+    "Name": "Dez!"
+  },
+  "Terrarium": {
+    "Name": "Terrário"
+  },
+  "TheAlmightyDollar": {
+    "Name": "Dinheiro Poderoso"
+  },
+  "TheArcheologist": {
+    "Name": "O Arqueólogo",
+    "BoardDescription": "+1 espaço de relíquia, -2 espaços de dádiva"
+  },
+  "TheBearAndTheBull": {
+    "Name": "Urso e Touro"
+  },
+  "TheBuilder": {
+    "Name": "O Construtor",
+    "BoardDescription": "Comece com uma relíquia rara aleatória; as metas são maiores"
+  },
+  "TheCalculator": {
+    "Name": "A Calculadora"
+  },
+  "TheClassic": {
+    "Name": "O Clássico",
+    "BoardDescription": "Sem regras especiais"
+  },
+  "TheClaw": {
+    "Name": "A Garra"
+  },
+  "TheContract": {
+    "Name": "O Contrato"
+  },
+  "TheCorner": {
+    "Name": "O Canto"
+  },
+  "TheEconomist": {
+    "Name": "O Economista",
+    "BoardDescription": "Cada compra que você faz aumenta o custo de todas as outras em 1"
+  },
+  "TheEdge": {
+    "Name": "No Limite"
+  },
+  "TheEverFlowingChalice": {
+    "Name": "Cálice Inesgotável",
+    "OverrideToolTip": "Pontos das letras acumulam de um turno para o outro"
+  },
+  "TheExaggerator": {
+    "Name": "O Exagerado",
+    "BoardDescription": "+10 !, 0 ?"
+  },
+  "TheFanatic": {
+    "Name": "O Fanático",
+    "BoardDescription": "-1 espaço de relíquia, +2 espaços de dádiva"
+  },
+  "TheGlobe": {
+    "Name": "O Globo"
+  },
+  "TheImpatient": {
+    "Name": "O Impaciente",
+    "BoardDescription": "Você tem apenas 10 minutos para vencer"
+  },
+  "TheInheritance": {
+    "Name": "A Herança",
+    "BoardDescription": "+20 de dinheiro inicial"
+  },
+  "TheInvestor": {
+    "Name": "O Investidor",
+    "BoardDescription": "Sem prêmios em dinheiro ao vencer,\n3 projetos de Juros Melhorados"
+  },
+  "TheLinguist": {
+    "Name": "O Linguista",
+    "BoardDescription": "Comece com um conjunto completo de peças de várias letras"
+  },
+  "TheMarkOfFive": {
+    "Name": "A Marca do Cinco"
+  },
+  "TheMarkOfSeven": {
+    "Name": "A Marca do Sete"
+  },
+  "TheMarkOfSix": {
+    "Name": "A Marca do Seis"
+  },
+  "TheMask": {
+    "Name": "A Máscara"
+  },
+  "TheMaw": {
+    "Name": "A Bocarra"
+  },
+  "TheMule": {
+    "Name": "A Mula",
+    "BoardDescription": "Você não pode vender nada"
+  },
+  "TheObelisk": {
+    "Name": "O Obelisco"
+  },
+  "TheProcrastinator": {
+    "Name": "O Procrastinador",
+    "BoardDescription": "Você tem apenas 1 turno"
+  },
+  "ThePurist": {
+    "Name": "O Purista",
+    "BoardDescription": "Sem relíquias na loja"
+  },
+  "TheShopKeeper": {
+    "Name": "O Lojista",
+    "ToolTip": "Desativa uma relíquia aleatória a cada turno"
+  },
+  "TheShuffler": {
+    "Name": "O Embaralhador",
+    "BoardDescription": "+4 Descartes, -1 Turno"
+  },
+  "TheSignOfOne": {
+    "Name": "O Sinal do Um"
+  },
+  "TheSignOfThree": {
+    "Name": "O Sinal do Três"
+  },
+  "TheSignOfTwo": {
+    "Name": "O Sinal do Dois"
+  },
+  "TheSlayer": {
+    "Name": "O Matador",
+    "BoardDescription": "Toda partida é contra um chefe"
+  },
+  "TheTest": {
+    "Name": "O Teste",
+    "BoardDescription": "+1 Turno"
+  },
+  "TheTutor": {
+    "Name": "O Tutor",
+    "ToolTip": "Ensina as regras do jogo"
+  },
+  "TheVirus": {
+    "Name": "O Vírus",
+    "OverrideToolTip": "A cada 4ª peça reativadora, converte uma peça adjacente em peça reativadora"
+  },
+  "TheWildChild": {
+    "Name": "A Criança Selvagem",
+    "BoardDescription": "Sem vogais  +10 ?"
+  },
+  "ThetaMon": {
+    "Name": "TetaMon"
+  },
+  "Thoth": {
+    "Name": "Tot"
+  },
+  "Three!": {
+    "Name": "Três!"
+  },
+  "TickTockClock": {
+    "Name": "Relógio Tique-Taque"
+  },
+  "TileDifficultyCurse": {
+    "DisplayName": "Maldição de Dificuldade"
+  },
+  "TintedSunglasses": {
+    "Name": "Óculos Escuros",
+    "OverrideToolTip": "Insígnias de Pontos ganhas viram insígnias de Multi"
+  },
+  "TithingPlate": {
+    "Name": "Bandeja do Dízimo"
+  },
+  "TransContinental": {
+    "Name": "Transcontinental"
+  },
+  "TutorRound1": {
+    "Name": "O Tutor",
+    "ToolTip": "O Tutor ensina as regras"
+  },
+  "TutorRound2": {
+    "Name": "O Tutor",
+    "ToolTip": "Ensina você a jogar"
+  },
+  "TutorShop": {
+    "Name": "O Tutor",
+    "ToolTip": "Ensina você a usar a loja"
+  },
+  "Two!": {
+    "Name": "Dois!"
+  },
+  "Unicorn": {
+    "Name": "O Unicórnio",
+    "ToolTip": "Desativa um item aleatório a cada turno"
+  },
+  "Uniqueness": {
+    "Name": "Unicidade"
+  },
+  "UpAndDown": {
+    "Name": "Cima e Baixo"
+  },
+  "UpCycling": {
+    "Name": "Reaproveitamento"
+  },
+  "Veles": {
+    "Name": "Veles"
+  },
+  "Verbosity": {
+    "Name": "Verbosidade"
+  },
+  "VerticalPincer": {
+    "DisplayName": "Pinça"
+  },
+  "Vidar": {
+    "Name": "Vidar"
+  },
+  "Vowellocity": {
+    "Name": "Vogalocidade",
+    "OverrideLetterDescription": "vogal"
+  },
+  "WeldingMask": {
+    "OverrideToolTip": "Peças rebitadas ganham +0,5x para cada peça rebitada adjacente"
+  },
+  "Whale": {
+    "Name": "Baleia",
+    "OverrideToolTip": "Você pode comprar até 5 caixas de peças por loja"
+  },
+  "Wig": {
+    "Name": "Peruca"
+  },
+  "XiMon": {
+    "Name": "XiMon"
+  },
+  "Yamm": {
+    "Name": "Yam",
+    "NormalToolTip": "Dobra os prêmios e as metas da partida",
+    "GoldenToolTip": "Quadruplica os prêmios e dobra as metas da partida"
+  }
+}

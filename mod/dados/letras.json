@@ -1,0 +1,1014 @@
+{
+  "versao": 1,
+  "pontos": {
+    "A": 1,
+    "E": 1,
+    "I": 1,
+    "O": 1,
+    "R": 1,
+    "S": 1,
+    "C": 2,
+    "D": 2,
+    "M": 2,
+    "N": 2,
+    "T": 2,
+    "U": 2,
+    "G": 3,
+    "L": 3,
+    "P": 3,
+    "V": 3,
+    "B": 5,
+    "Ç": 5,
+    "F": 5,
+    "H": 5,
+    "J": 10,
+    "Q": 10,
+    "X": 10,
+    "Z": 10,
+    "?": 0,
+    "!": 8,
+    "AO": 2,
+    "ÇA": 6,
+    "CH": 7,
+    "JA": 11,
+    "LH": 8,
+    "NH": 7,
+    "QU": 12,
+    "RR": 2,
+    "SS": 2,
+    "ZE": 11
+  },
+  "frequencias": {
+    "DefaultFrequency": [
+      {
+        "letter": "A",
+        "frequency": 8
+      },
+      {
+        "letter": "B",
+        "frequency": 1
+      },
+      {
+        "letter": "C",
+        "frequency": 2
+      },
+      {
+        "letter": "Ç",
+        "frequency": 1
+      },
+      {
+        "letter": "D",
+        "frequency": 1
+      },
+      {
+        "letter": "E",
+        "frequency": 6
+      },
+      {
+        "letter": "F",
+        "frequency": 1
+      },
+      {
+        "letter": "G",
+        "frequency": 1
+      },
+      {
+        "letter": "H",
+        "frequency": 1
+      },
+      {
+        "letter": "I",
+        "frequency": 4
+      },
+      {
+        "letter": "J",
+        "frequency": 1
+      },
+      {
+        "letter": "L",
+        "frequency": 1
+      },
+      {
+        "letter": "M",
+        "frequency": 2
+      },
+      {
+        "letter": "N",
+        "frequency": 2
+      },
+      {
+        "letter": "O",
+        "frequency": 5
+      },
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "Q",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 3
+      },
+      {
+        "letter": "S",
+        "frequency": 3
+      },
+      {
+        "letter": "T",
+        "frequency": 2
+      },
+      {
+        "letter": "U",
+        "frequency": 2
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "X",
+        "frequency": 1
+      },
+      {
+        "letter": "Z",
+        "frequency": 1
+      },
+      {
+        "letter": "?",
+        "frequency": 2
+      }
+    ],
+    "2_StartForTen_Frequency": [
+      {
+        "letter": "A",
+        "frequency": 8
+      },
+      {
+        "letter": "B",
+        "frequency": 1
+      },
+      {
+        "letter": "C",
+        "frequency": 2
+      },
+      {
+        "letter": "Ç",
+        "frequency": 1
+      },
+      {
+        "letter": "D",
+        "frequency": 1
+      },
+      {
+        "letter": "E",
+        "frequency": 6
+      },
+      {
+        "letter": "F",
+        "frequency": 1
+      },
+      {
+        "letter": "G",
+        "frequency": 1
+      },
+      {
+        "letter": "H",
+        "frequency": 1
+      },
+      {
+        "letter": "I",
+        "frequency": 4
+      },
+      {
+        "letter": "L",
+        "frequency": 1
+      },
+      {
+        "letter": "M",
+        "frequency": 2
+      },
+      {
+        "letter": "N",
+        "frequency": 2
+      },
+      {
+        "letter": "O",
+        "frequency": 5
+      },
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 3
+      },
+      {
+        "letter": "S",
+        "frequency": 3
+      },
+      {
+        "letter": "T",
+        "frequency": 2
+      },
+      {
+        "letter": "U",
+        "frequency": 2
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "?",
+        "frequency": 2
+      }
+    ],
+    "ExaggeratorFrequency": [
+      {
+        "letter": "A",
+        "frequency": 8
+      },
+      {
+        "letter": "B",
+        "frequency": 1
+      },
+      {
+        "letter": "C",
+        "frequency": 2
+      },
+      {
+        "letter": "Ç",
+        "frequency": 1
+      },
+      {
+        "letter": "D",
+        "frequency": 1
+      },
+      {
+        "letter": "E",
+        "frequency": 6
+      },
+      {
+        "letter": "F",
+        "frequency": 1
+      },
+      {
+        "letter": "G",
+        "frequency": 1
+      },
+      {
+        "letter": "H",
+        "frequency": 1
+      },
+      {
+        "letter": "I",
+        "frequency": 4
+      },
+      {
+        "letter": "J",
+        "frequency": 1
+      },
+      {
+        "letter": "L",
+        "frequency": 1
+      },
+      {
+        "letter": "M",
+        "frequency": 2
+      },
+      {
+        "letter": "N",
+        "frequency": 2
+      },
+      {
+        "letter": "O",
+        "frequency": 5
+      },
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "Q",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 3
+      },
+      {
+        "letter": "S",
+        "frequency": 3
+      },
+      {
+        "letter": "T",
+        "frequency": 2
+      },
+      {
+        "letter": "U",
+        "frequency": 2
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "X",
+        "frequency": 1
+      },
+      {
+        "letter": "Z",
+        "frequency": 1
+      },
+      {
+        "letter": "!",
+        "frequency": 10
+      }
+    ],
+    "LinguistFrequency": [
+      {
+        "letter": "A",
+        "frequency": 8
+      },
+      {
+        "letter": "B",
+        "frequency": 1
+      },
+      {
+        "letter": "C",
+        "frequency": 2
+      },
+      {
+        "letter": "Ç",
+        "frequency": 1
+      },
+      {
+        "letter": "D",
+        "frequency": 1
+      },
+      {
+        "letter": "E",
+        "frequency": 6
+      },
+      {
+        "letter": "F",
+        "frequency": 1
+      },
+      {
+        "letter": "G",
+        "frequency": 1
+      },
+      {
+        "letter": "H",
+        "frequency": 1
+      },
+      {
+        "letter": "I",
+        "frequency": 4
+      },
+      {
+        "letter": "J",
+        "frequency": 1
+      },
+      {
+        "letter": "L",
+        "frequency": 1
+      },
+      {
+        "letter": "M",
+        "frequency": 2
+      },
+      {
+        "letter": "N",
+        "frequency": 2
+      },
+      {
+        "letter": "O",
+        "frequency": 5
+      },
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "Q",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 3
+      },
+      {
+        "letter": "S",
+        "frequency": 3
+      },
+      {
+        "letter": "T",
+        "frequency": 2
+      },
+      {
+        "letter": "U",
+        "frequency": 2
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "X",
+        "frequency": 1
+      },
+      {
+        "letter": "Z",
+        "frequency": 1
+      },
+      {
+        "letter": "?",
+        "frequency": 2
+      },
+      {
+        "letter": "AO",
+        "frequency": 1
+      },
+      {
+        "letter": "ÇA",
+        "frequency": 1
+      },
+      {
+        "letter": "CH",
+        "frequency": 1
+      },
+      {
+        "letter": "JA",
+        "frequency": 1
+      },
+      {
+        "letter": "LH",
+        "frequency": 1
+      },
+      {
+        "letter": "NH",
+        "frequency": 1
+      },
+      {
+        "letter": "QU",
+        "frequency": 1
+      },
+      {
+        "letter": "RR",
+        "frequency": 1
+      },
+      {
+        "letter": "SS",
+        "frequency": 1
+      },
+      {
+        "letter": "ZE",
+        "frequency": 1
+      }
+    ],
+    "WildChildFrequency": [
+      {
+        "letter": "B",
+        "frequency": 1
+      },
+      {
+        "letter": "C",
+        "frequency": 2
+      },
+      {
+        "letter": "Ç",
+        "frequency": 1
+      },
+      {
+        "letter": "D",
+        "frequency": 2
+      },
+      {
+        "letter": "F",
+        "frequency": 1
+      },
+      {
+        "letter": "G",
+        "frequency": 1
+      },
+      {
+        "letter": "H",
+        "frequency": 1
+      },
+      {
+        "letter": "J",
+        "frequency": 1
+      },
+      {
+        "letter": "L",
+        "frequency": 2
+      },
+      {
+        "letter": "M",
+        "frequency": 2
+      },
+      {
+        "letter": "N",
+        "frequency": 2
+      },
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "Q",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 4
+      },
+      {
+        "letter": "S",
+        "frequency": 4
+      },
+      {
+        "letter": "T",
+        "frequency": 2
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "X",
+        "frequency": 1
+      },
+      {
+        "letter": "Z",
+        "frequency": 1
+      },
+      {
+        "letter": "?",
+        "frequency": 12
+      }
+    ],
+    "NoEsFrequency": [
+      {
+        "letter": "A",
+        "frequency": 10
+      },
+      {
+        "letter": "B",
+        "frequency": 1
+      },
+      {
+        "letter": "C",
+        "frequency": 2
+      },
+      {
+        "letter": "Ç",
+        "frequency": 1
+      },
+      {
+        "letter": "D",
+        "frequency": 1
+      },
+      {
+        "letter": "F",
+        "frequency": 1
+      },
+      {
+        "letter": "G",
+        "frequency": 1
+      },
+      {
+        "letter": "H",
+        "frequency": 1
+      },
+      {
+        "letter": "I",
+        "frequency": 5
+      },
+      {
+        "letter": "J",
+        "frequency": 1
+      },
+      {
+        "letter": "L",
+        "frequency": 1
+      },
+      {
+        "letter": "M",
+        "frequency": 2
+      },
+      {
+        "letter": "N",
+        "frequency": 2
+      },
+      {
+        "letter": "O",
+        "frequency": 6
+      },
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "Q",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 3
+      },
+      {
+        "letter": "S",
+        "frequency": 3
+      },
+      {
+        "letter": "T",
+        "frequency": 2
+      },
+      {
+        "letter": "U",
+        "frequency": 2
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "X",
+        "frequency": 1
+      },
+      {
+        "letter": "Z",
+        "frequency": 1
+      },
+      {
+        "letter": "?",
+        "frequency": 3
+      }
+    ],
+    "AllWild": [
+      {
+        "letter": "?",
+        "frequency": 12
+      }
+    ],
+    "OneTileFrequency": [
+      {
+        "letter": "B",
+        "frequency": 1
+      }
+    ],
+    "TestFrequency": [
+      {
+        "letter": "AO",
+        "frequency": 1
+      },
+      {
+        "letter": "ÇA",
+        "frequency": 1
+      },
+      {
+        "letter": "CH",
+        "frequency": 1
+      },
+      {
+        "letter": "JA",
+        "frequency": 1
+      },
+      {
+        "letter": "LH",
+        "frequency": 1
+      },
+      {
+        "letter": "NH",
+        "frequency": 1
+      },
+      {
+        "letter": "QU",
+        "frequency": 1
+      },
+      {
+        "letter": "RR",
+        "frequency": 1
+      },
+      {
+        "letter": "SS",
+        "frequency": 1
+      },
+      {
+        "letter": "ZE",
+        "frequency": 1
+      },
+      {
+        "letter": "A",
+        "frequency": 1
+      }
+    ],
+    "TrailerFrequency": [
+      {
+        "letter": "P",
+        "frequency": 1
+      },
+      {
+        "letter": "A",
+        "frequency": 2
+      },
+      {
+        "letter": "L",
+        "frequency": 1
+      },
+      {
+        "letter": "V",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 1
+      },
+      {
+        "letter": "S",
+        "frequency": 1
+      },
+      {
+        "letter": "!",
+        "frequency": 2
+      }
+    ],
+    "WildTestFrequency": [
+      {
+        "letter": "C",
+        "frequency": 1
+      },
+      {
+        "letter": "A",
+        "frequency": 2
+      },
+      {
+        "letter": "S",
+        "frequency": 2
+      },
+      {
+        "letter": "O",
+        "frequency": 1
+      },
+      {
+        "letter": "R",
+        "frequency": 1
+      },
+      {
+        "letter": "?",
+        "frequency": 2
+      }
+    ]
+  },
+  "alfabeto": [
+    "A",
+    "B",
+    "C",
+    "Ç",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "X",
+    "Z"
+  ],
+  "vogais": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U"
+  ],
+  "remover_letras": [
+    "K",
+    "W",
+    "Y"
+  ],
+  "multiletras": [
+    "AO",
+    "ÇA",
+    "CH",
+    "JA",
+    "LH",
+    "NH",
+    "QU",
+    "RR",
+    "SS",
+    "ZE"
+  ],
+  "the_mask_sufixos": [
+    "AR",
+    "AO",
+    "ES",
+    "EM"
+  ],
+  "reliquias_letras": {
+    "Encarta": [
+      "A",
+      "B",
+      "C",
+      "Ç",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "X",
+      "Z"
+    ],
+    "Continuity": [
+      "B",
+      "C",
+      "Ç",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L",
+      "M",
+      "N",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "V",
+      "X",
+      "Z"
+    ],
+    "EncyclopediaA-D": [
+      "A",
+      "B",
+      "C",
+      "Ç",
+      "D"
+    ],
+    "EncyclopediaE-H": [
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "EncyclopediaI-M": [
+      "I",
+      "J",
+      "L",
+      "M"
+    ],
+    "EncyclopediaN-R": [
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R"
+    ],
+    "EncyclopediaS-Z": [
+      "S",
+      "T",
+      "U",
+      "V",
+      "X",
+      "Z"
+    ],
+    "TickTockClock": [
+      "T",
+      "C",
+      "Q"
+    ]
+  },
+  "tutorial": {
+    "palavra1": "CASA",
+    "palavra2": "NOTAS",
+    "palavra_cruzada": "CASAS",
+    "posicoes_palavra1": [
+      {
+        "x": 5,
+        "y": 5,
+        "letter": "C"
+      },
+      {
+        "x": 6,
+        "y": 5,
+        "letter": "A"
+      },
+      {
+        "x": 7,
+        "y": 5,
+        "letter": "S"
+      },
+      {
+        "x": 8,
+        "y": 5,
+        "letter": "A"
+      }
+    ],
+    "posicoes_palavra2": [
+      {
+        "x": 9,
+        "y": 1,
+        "letter": "N"
+      },
+      {
+        "x": 9,
+        "y": 2,
+        "letter": "O"
+      },
+      {
+        "x": 9,
+        "y": 3,
+        "letter": "T"
+      },
+      {
+        "x": 9,
+        "y": 4,
+        "letter": "A"
+      },
+      {
+        "x": 9,
+        "y": 5,
+        "letter": "S"
+      }
+    ],
+    "sort_order": [
+      {
+        "letter": "C",
+        "occurrence": 0,
+        "sort_order": -10.0
+      },
+      {
+        "letter": "A",
+        "occurrence": 0,
+        "sort_order": -9.0
+      },
+      {
+        "letter": "S",
+        "occurrence": 0,
+        "sort_order": -8.0
+      },
+      {
+        "letter": "A",
+        "occurrence": 1,
+        "sort_order": -7.0
+      },
+      {
+        "letter": "N",
+        "occurrence": 0,
+        "sort_order": -6.0
+      },
+      {
+        "letter": "O",
+        "occurrence": 0,
+        "sort_order": -5.0
+      },
+      {
+        "letter": "T",
+        "occurrence": 0,
+        "sort_order": -4.0
+      },
+      {
+        "letter": "A",
+        "occurrence": 2,
+        "sort_order": -3.0
+      },
+      {
+        "letter": "S",
+        "occurrence": 1,
+        "sort_order": -2.0
+      }
+    ]
+  }
+}

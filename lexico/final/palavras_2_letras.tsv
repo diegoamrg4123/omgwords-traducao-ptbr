@@ -1,0 +1,73 @@
+palavra	em_nucleo	em_complemento	em_frente01_alta	qtd_fontes_abertas	fontes_abertas
+ah	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+ai	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ao	sim	nao	nao	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+ar	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+as	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+az	sim	nao	nao	5	VERO, Aspell, pythonprobr, MorphoBr, fserb
+be	sim	nao	nao	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf
+bi	sim	nao	nao	5	VERO, Aspell, pythonprobr, MorphoBr, fserb
+ca	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+cu	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+da	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+de	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+do	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+eh	sim	nao	nao	5	VERO, Aspell, pythonprobr, fserb, jfoclpf
+ei	sim	nao	sim	5	VERO, Aspell, pythonprobr, MorphoBr, fserb
+em	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+es	nao	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+eu	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ex	nao	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+fa	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+fe	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+fi	nao	sim	sim	4	VERO, Aspell, pythonprobr, fserb
+ha	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ia	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ih	sim	nao	nao	5	VERO, Aspell, pythonprobr, IME-USP, fserb
+ir	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ja	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+la	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+le	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+li	sim	nao	sim	6	VERO, Aspell, IME-USP, MorphoBr, fserb, jfoclpf
+lo	sim	nao	nao	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ma	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+me	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+mi	sim	nao	nao	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf
+mo	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+mu	sim	nao	nao	5	VERO, Aspell, pythonprobr, MorphoBr, fserb
+na	sim	nao	nao	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+ne	sim	nao	nao	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf
+ni	nao	sim	sim	4	VERO, Aspell, pythonprobr, fserb
+no	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+nu	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+oh	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+oi	sim	nao	sim	5	VERO, Aspell, pythonprobr, IME-USP, fserb
+om	nao	nao	sim	3	VERO, Aspell, pythonprobr
+os	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, jfoclpf
+ou	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+pa	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+pe	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+pi	sim	nao	sim	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf
+po	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ra	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+re	sim	nao	sim	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf
+ri	sim	nao	sim	6	VERO, Aspell, IME-USP, MorphoBr, fserb, jfoclpf
+ro	sim	nao	sim	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf
+sa	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+se	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+si	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+so	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ta	sim	nao	nao	5	VERO, Aspell, pythonprobr, fserb, jfoclpf
+te	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ti	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+tu	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+uh	sim	nao	nao	5	VERO, Aspell, pythonprobr, IME-USP, fserb
+ui	sim	nao	sim	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+um	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+va	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+ve	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+vi	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+xa	sim	nao	sim	7	VERO, Aspell, pythonprobr, IME-USP, MorphoBr, fserb, jfoclpf
+xi	sim	nao	nao	6	VERO, Aspell, pythonprobr, IME-USP, fserb, jfoclpf
+xo	sim	nao	sim	5	VERO, Aspell, pythonprobr, fserb, jfoclpf
+ze	sim	nao	sim	6	VERO, Aspell, pythonprobr, MorphoBr, fserb, jfoclpf

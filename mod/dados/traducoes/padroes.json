@@ -1,0 +1,3687 @@
+[
+  {
+    "en": "^Version ([0-9][0-9.]*)\\nNew Challenge: The First Challenge(\\n*)$",
+    "pt": "Versão $1\nNovo Desafio: O Primeiro Desafio$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Version ([0-9][0-9.]*)\\nNew Challenge: Starter For Ten(\\n*)$",
+    "pt": "Versão $1\nNovo Desafio: Começando com Dez$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Version ([0-9][0-9.]*)\\nNew Challenge: The Lair Of The Dragon(\\n*)$",
+    "pt": "Versão $1\nNovo Desafio: O Covil do Dragão$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Version ([0-9][0-9.]*)\\nNew Challenge: Chomp Chomp Chomp(\\n*)$",
+    "pt": "Versão $1\nNovo Desafio: Nhac Nhac Nhac$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Version ([0-9][0-9.]*)\\nNew Challenge: Boss Rush Rush(\\n*)$",
+    "pt": "Versão $1\nNovo Desafio: Corrida de Chefes$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Version ([0-9][0-9.]*)\\nNew Challenge: (.+?)(\\n*)$",
+    "pt": "Versão $1\nNovo Desafio: $2$3",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Version ([0-9][0-9.]*)(\\n*)$",
+    "pt": "Versão $1$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^New Challenge: The First Challenge(\\n*)$",
+    "pt": "Novo Desafio: O Primeiro Desafio$1",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^New Challenge: Starter For Ten(\\n*)$",
+    "pt": "Novo Desafio: Começando com Dez$1",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^New Challenge: The Lair Of The Dragon(\\n*)$",
+    "pt": "Novo Desafio: O Covil do Dragão$1",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^New Challenge: Chomp Chomp Chomp(\\n*)$",
+    "pt": "Novo Desafio: Nhac Nhac Nhac$1",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^New Challenge: Boss Rush Rush(\\n*)$",
+    "pt": "Novo Desafio: Corrida de Chefes$1",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^New Challenge: (.+?)(\\n*)$",
+    "pt": "Novo Desafio: $1$2",
+    "contexto": "StartController/Orchestrator.Version (campo serializado em level0)"
+  },
+  {
+    "en": "^Score\\n<size=2\\.5px>(.+)\\n<size=1\\.5px><mspace=0em>To Earn (.+)$",
+    "pt": "Meta\n<size=2.5px>$1\n<size=1.5px><mspace=0em>Ganha $2",
+    "contexto": "TargetBoardNormal.UpdateText"
+  },
+  {
+    "en": "^Score\\n<size=2\\.5px>(.+)<size=1\\.5px>\\nTo Earn (.+)$",
+    "pt": "Meta\n<size=2.5px>$1<size=1.5px>\nGanha $2",
+    "contexto": "textos_ui.json (TargetBoard prefab)"
+  },
+  {
+    "en": "^Score\\n<size=2\\.5px>(.+)\\n<size=1\\.5px>To Win!$",
+    "pt": "Meta\n<size=2.5px>$1\n<size=1.5px>p/ Vencer!",
+    "contexto": "TargetBoardFinals.Start/Update"
+  },
+  {
+    "en": "^Score\\n(1)(?![0-9]|[.,][0-9]) Million\\nTo Earn (.+)$",
+    "pt": "Meta\n$1 Milhão\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (Million)"
+  },
+  {
+    "en": "^Score\\n([0-9.,]+) Million\\nTo Earn (.+)$",
+    "pt": "Meta\n$1 Milhões\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (Million)"
+  },
+  {
+    "en": "^Score\\n(1)(?![0-9]|[.,][0-9]) Billion\\nTo Earn (.+)$",
+    "pt": "Meta\n$1 Bilhão\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (Billion)"
+  },
+  {
+    "en": "^Score\\n([0-9.,]+) Billion\\nTo Earn (.+)$",
+    "pt": "Meta\n$1 Bilhões\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (Billion)"
+  },
+  {
+    "en": "^Score\\n(1)(?![0-9]|[.,][0-9]) Trillion\\nTo Earn (.+)$",
+    "pt": "Meta\n$1 Trilhão\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (Trillion)"
+  },
+  {
+    "en": "^Score\\n([0-9.,]+) Trillion\\nTo Earn (.+)$",
+    "pt": "Meta\n$1 Trilhões\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (Trillion)"
+  },
+  {
+    "en": "^Score\\n(.+)\\nTo Earn (.+)$",
+    "pt": "Meta\n$1\nGanha $2",
+    "contexto": "TargetBoardNormal.UpdateText (>=1M generico)"
+  },
+  {
+    "en": "^(1)(?![0-9]|[.,][0-9])\\s+Million$",
+    "pt": "$1 Milhão",
+    "contexto": "StringExtension.BigNumberFormat"
+  },
+  {
+    "en": "^([0-9.,]+)\\s+Million$",
+    "pt": "$1 Milhões",
+    "contexto": "StringExtension.BigNumberFormat"
+  },
+  {
+    "en": "^(1)(?![0-9]|[.,][0-9])\\s+Billion$",
+    "pt": "$1 Bilhão",
+    "contexto": "StringExtension.BigNumberFormat"
+  },
+  {
+    "en": "^([0-9.,]+)\\s+Billion$",
+    "pt": "$1 Bilhões",
+    "contexto": "StringExtension.BigNumberFormat"
+  },
+  {
+    "en": "^(1)(?![0-9]|[.,][0-9])\\s+Trillion$",
+    "pt": "$1 Trilhão",
+    "contexto": "StringExtension.BigNumberFormat"
+  },
+  {
+    "en": "^([0-9.,]+)\\s+Trillion$",
+    "pt": "$1 Trilhões",
+    "contexto": "StringExtension.BigNumberFormat"
+  },
+  {
+    "en": "^Round (\\d+)\\n\\rof Infinity$",
+    "pt": "Rodada $1\n\rdo Infinito",
+    "contexto": "TournamentFactory.BuildMatch"
+  },
+  {
+    "en": "^Round (\\d+)\\n\\rof (\\d+)$",
+    "pt": "Rodada $1\n\rde $2",
+    "contexto": "TournamentFactory.BuildMatch"
+  },
+  {
+    "en": "^Round (\\d+)\\nof (\\d+)$",
+    "pt": "Rodada $1\nde $2",
+    "contexto": "textos_ui.json (RoundSign prefab)"
+  },
+  {
+    "en": "^Next:\\n\\r(\\d+) of Infinity$",
+    "pt": "Próx.:\n\r$1 do Infinito",
+    "contexto": "TournamentFactory.BuildShop"
+  },
+  {
+    "en": "^Next:\\n\\r(\\d+) of (\\d+)$",
+    "pt": "Próx.:\n\r$1 de $2",
+    "contexto": "TournamentFactory.BuildShop"
+  },
+  {
+    "en": "^Next:\\n\\r(.+)$",
+    "pt": "Próx.:\n\r$1",
+    "contexto": "TournamentFactory.BuildShop"
+  },
+  {
+    "en": "^To Win: (.+)$",
+    "pt": "Para Vencer: $1",
+    "contexto": "NextRoundSign.GetToolTipInfos"
+  },
+  {
+    "en": "^Bronze: (.+)\\nSilver: (.+)\\nGold: (.+)\\n$",
+    "pt": "Bronze: $1\nPrata: $2\nOuro: $3\n",
+    "contexto": "NextRoundSign.GetToolTipInfos"
+  },
+  {
+    "en": "^Reroll \\$(\\d+)$",
+    "pt": "Renovar $$$1",
+    "contexto": "ShopController.UpdateRerollButton"
+  },
+  {
+    "en": "^Sell: \\$(\\d+)(\\n?)$",
+    "pt": "Vender: $$$1$2",
+    "contexto": "ToolTipComplex.Initialise"
+  },
+  {
+    "en": "^Page (\\d+) of (\\d+)$",
+    "pt": "Página $1 de $2",
+    "contexto": "UICollectionViewer.UpdatePage"
+  },
+  {
+    "en": "^(.+)\\r\\nUnlocked!$",
+    "pt": "$1\r\nDesbloqueado!",
+    "contexto": "UIUnlockDisplay.Initialise"
+  },
+  {
+    "en": "^Golden (.+)$",
+    "pt": "$1 (dourada)",
+    "contexto": "RefBoon.GetToolTipInfo"
+  },
+  {
+    "en": "^(.+) is not a valid word$",
+    "pt": "$1 não é uma palavra válida",
+    "contexto": "PlayValidator.Validate"
+  },
+  {
+    "en": "^Choose up to (1)(?![0-9]|[.,][0-9]) tiles to destroy\\.$",
+    "pt": "Escolha até $1 peça para destruir.",
+    "contexto": "ActionBehaviourSelectAndDestroyTile.StartAction"
+  },
+  {
+    "en": "^Choose up to (\\d+) tiles to destroy\\.$",
+    "pt": "Escolha até $1 peças para destruir.",
+    "contexto": "ActionBehaviourSelectAndDestroyTile.StartAction"
+  },
+  {
+    "en": "^Choose (1)(?![0-9]|[.,][0-9]) tiles to double the points on$",
+    "pt": "Escolha $1 peça para dobrar os pontos",
+    "contexto": "ActionBehaviourSelectAndDoubleTile.StartAction"
+  },
+  {
+    "en": "^Choose (\\d+) tiles to double the points on$",
+    "pt": "Escolha $1 peças para dobrar os pontos",
+    "contexto": "ActionBehaviourSelectAndDoubleTile.StartAction"
+  },
+  {
+    "en": "^Choose a tile to x([0-9]+(?:[.,][0-9]+)?) the points on$",
+    "pt": "Escolha uma peça para multiplicar os pontos por x$1",
+    "contexto": "ActionBehaviourSelectAndDoubleTile.StartAction"
+  },
+  {
+    "en": "^Choose (1)(?![0-9]|[.,][0-9]) tiles to x([0-9]+(?:[.,][0-9]+)?) the points on$",
+    "pt": "Escolha $1 peça para multiplicar os pontos por x$2",
+    "contexto": "ActionBehaviourSelectAndDoubleTile.StartAction"
+  },
+  {
+    "en": "^Choose (\\d+) tiles to x([0-9]+(?:[.,][0-9]+)?) the points on$",
+    "pt": "Escolha $1 peças para multiplicar os pontos por x$2",
+    "contexto": "ActionBehaviourSelectAndDoubleTile.StartAction"
+  },
+  {
+    "en": "^Choose up to (1)(?![0-9]|[.,][0-9]) tiles to duplicate\\.$",
+    "pt": "Escolha até $1 peça para duplicar.",
+    "contexto": "ActionBehaviourSelectAndDuplicateTile.StartAction"
+  },
+  {
+    "en": "^Choose up to (\\d+) tiles to duplicate\\.$",
+    "pt": "Escolha até $1 peças para duplicar.",
+    "contexto": "ActionBehaviourSelectAndDuplicateTile.StartAction"
+  },
+  {
+    "en": "^Choose up to (1)(?![0-9]|[.,][0-9]) tiles to stamp\\.$",
+    "pt": "Escolha até $1 peça para carimbar.",
+    "contexto": "ActionBehaviourSelectAndStampTile.StartAction"
+  },
+  {
+    "en": "^Choose up to (\\d+) tiles to stamp\\.$",
+    "pt": "Escolha até $1 peças para carimbar.",
+    "contexto": "ActionBehaviourSelectAndStampTile.StartAction"
+  },
+  {
+    "en": "^Choose (?:up to|upto) (1)(?![0-9]|[.,][0-9]) tiles to add to your bag$",
+    "pt": "Escolha até $1 peça para adicionar ao seu saco",
+    "contexto": "UITileBoxChooser / RefBuyATileBox.GetToolTipText"
+  },
+  {
+    "en": "^Choose (?:up to|upto) (\\d+) tiles to add to your bag$",
+    "pt": "Escolha até $1 peças para adicionar ao seu saco",
+    "contexto": "UITileBoxChooser / RefBuyATileBox.GetToolTipText"
+  },
+  {
+    "en": "^x(1)(?![0-9]|[.,][0-9]) points each turn\\.$",
+    "pt": "x$1 ponto a cada turno.",
+    "contexto": "RefBadgeDoubler.GetToolTip"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) points each turn\\.$",
+    "pt": "x$1 pontos a cada turno.",
+    "contexto": "RefBadgeDoubler.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) multi each turn\\.$",
+    "pt": "+$1 Multi a cada turno.",
+    "contexto": "RefBadgeMulti.GetToolTip"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) points each turn\\.$",
+    "pt": "+$1 ponto a cada turno.",
+    "contexto": "RefBadgePoints.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) points each turn\\.$",
+    "pt": "+$1 pontos a cada turno.",
+    "contexto": "RefBadgePoints.GetToolTip"
+  },
+  {
+    "en": "^Gives you (\\d+) cash when you win a match\\.$",
+    "pt": "Dá $$$1 quando você vence uma partida.",
+    "contexto": "RefBadgeVictoryCash.GetToolTip"
+  },
+  {
+    "en": "^(.+) Badges$",
+    "pt": "Insígnias de $1",
+    "contexto": "RefBadgeVictoryCash.OnWin"
+  },
+  {
+    "en": "^Add a (1)(?![0-9]|[.,][0-9])-Point (.+) to your bag$",
+    "pt": "Adicione $2 de $1 ponto ao seu saco",
+    "contexto": "RefBoonAddTileToBag.GetToolTipGolden"
+  },
+  {
+    "en": "^Add a (\\d+)-Point (.+) to your bag$",
+    "pt": "Adicione $2 de $1 pontos ao seu saco",
+    "contexto": "RefBoonAddTileToBag.GetToolTipGolden"
+  },
+  {
+    "en": "^Add a (.+) to your bag$",
+    "pt": "Adicione $1 ao seu saco",
+    "contexto": "RefBoonAddTileToBag.GetToolTipNormal"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) (.+) badges$",
+    "pt": "+$1 insígnia de $2",
+    "contexto": "RefBoonBadges.GetToolTipNormal/Golden"
+  },
+  {
+    "en": "^\\+(\\d+) (.+) badges$",
+    "pt": "+$1 insígnias de $2",
+    "contexto": "RefBoonBadges.GetToolTipNormal/Golden"
+  },
+  {
+    "en": "^Create (\\d+) random Boons \\n\\rMust have room$",
+    "pt": "Crie $1 dádivas aleatórias \n\rPrecisa ter espaço",
+    "contexto": "RefBoonCreateBoons.GetToolTipNormal"
+  },
+  {
+    "en": "^Create (\\d+) random Golden Boons \\n\\rMust have room$",
+    "pt": "Crie $1 dádivas douradas aleatórias \n\rPrecisa ter espaço",
+    "contexto": "RefBoonCreateBoons.GetToolTipGolden"
+  },
+  {
+    "en": "^Destroy (1)(?![0-9]|[.,][0-9]) tiles in the rack$",
+    "pt": "Destrua $1 peça no suporte",
+    "contexto": "RefBoonDestroyTiles.GetToolTipNormal"
+  },
+  {
+    "en": "^Destroy (\\d+) tiles in the rack$",
+    "pt": "Destrua $1 peças no suporte",
+    "contexto": "RefBoonDestroyTiles.GetToolTipNormal"
+  },
+  {
+    "en": "^Destroy upto (1)(?![0-9]|[.,][0-9]) random tiles in the bag\\. \\(Not stamped, multi-letter or punctuation\\)$",
+    "pt": "Destrua até $1 peça aleatórias no saco. (Sem carimbo, várias letras ou pontuação)",
+    "contexto": "RefBoonDestroyTiles.GetToolTipGolden"
+  },
+  {
+    "en": "^Destroy upto (\\d+) random tiles in the bag\\. \\(Not stamped, multi-letter or punctuation\\)$",
+    "pt": "Destrua até $1 peças aleatórias no saco. (Sem carimbo, várias letras ou pontuação)",
+    "contexto": "RefBoonDestroyTiles.GetToolTipGolden"
+  },
+  {
+    "en": "^Double the Points on (1)(?![0-9]|[.,][0-9]) tiles in the rack$",
+    "pt": "Dobre os pontos de $1 peça no suporte",
+    "contexto": "RefBoonDoublePoints.GetToolTipNormal"
+  },
+  {
+    "en": "^Double the Points on (\\d+) tiles in the rack$",
+    "pt": "Dobre os pontos de $1 peças no suporte",
+    "contexto": "RefBoonDoublePoints.GetToolTipNormal"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) the Points on a tile in the rack$",
+    "pt": "Multiplique por x$1 os pontos de uma peça no suporte",
+    "contexto": "RefBoonDoublePoints.GetToolTipGolden"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) the Points on (1)(?![0-9]|[.,][0-9]) tiles in the rack$",
+    "pt": "Multiplique por x$1 os pontos de $2 peça no suporte",
+    "contexto": "RefBoonDoublePoints.GetToolTipGolden"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) the Points on (\\d+) tiles in the rack$",
+    "pt": "Multiplique por x$1 os pontos de $2 peças no suporte",
+    "contexto": "RefBoonDoublePoints.GetToolTipGolden"
+  },
+  {
+    "en": "^Duplicate (1)(?![0-9]|[.,][0-9]) tiles in the rack$",
+    "pt": "Duplique $1 peça no suporte",
+    "contexto": "RefBoonDuplicateTiles.GetToolTipNormal"
+  },
+  {
+    "en": "^Duplicate (\\d+) tiles in the rack$",
+    "pt": "Duplique $1 peças no suporte",
+    "contexto": "RefBoonDuplicateTiles.GetToolTipNormal"
+  },
+  {
+    "en": "^Adds (\\d+) Magic Flowers to the board$",
+    "pt": "Adiciona $1 Flores Mágicas ao tabuleiro",
+    "contexto": "RefBoonFlower.GetToolTipGolden"
+  },
+  {
+    "en": "^Add lots of temporary (.+) stickers to the board$",
+    "pt": "Adicione muitos adesivos temporários de $1 ao tabuleiro",
+    "contexto": "RefBoonMidas.GetToolTipNormal"
+  },
+  {
+    "en": "^Add even more temporary (.+) stickers to the board$",
+    "pt": "Adicione ainda mais adesivos temporários de $1 ao tabuleiro",
+    "contexto": "RefBoonMidas.GetToolTipGolden"
+  },
+  {
+    "en": "^Add a (.+) sticker to a random square$",
+    "pt": "Adicione um adesivo de $1 a uma casa aleatória",
+    "contexto": "RefBoonSquare / Flower / Pincer"
+  },
+  {
+    "en": "^Add a (.+) sticker to 1 random squares$",
+    "pt": "Adicione um adesivo de $1 a 1 casa aleatória",
+    "contexto": "RefBoonSquare (singular bug no jogo)"
+  },
+  {
+    "en": "^Add a (.+) sticker to (\\d+) random squares$",
+    "pt": "Adicione um adesivo de $1 a $2 casas aleatórias",
+    "contexto": "RefBoonSquare / Flower / Pincer"
+  },
+  {
+    "en": "^Add a (.+) stamp to a tile in the rack$",
+    "pt": "Adicione um carimbo de $1 a uma peça no suporte",
+    "contexto": "RefBoonStamp.GetToolTipNormal/Golden"
+  },
+  {
+    "en": "^Add a (.+) stamp to (1)(?![0-9]|[.,][0-9]) tiles in the rack$",
+    "pt": "Adicione um carimbo de $1 a $2 peça no suporte",
+    "contexto": "RefBoonStamp.GetToolTipNormal/Golden"
+  },
+  {
+    "en": "^Add a (.+) stamp to (\\d+) tiles in the rack$",
+    "pt": "Adicione um carimbo de $1 a $2 peças no suporte",
+    "contexto": "RefBoonStamp.GetToolTipNormal/Golden"
+  },
+  {
+    "en": "^Increase starting Turns by ([0-9]+(?:[.,][0-9]+)?)\\.$",
+    "pt": "Aumenta os turnos iniciais em $1.",
+    "contexto": "RefHonourStatBonus.GetToolTipText"
+  },
+  {
+    "en": "^Increase starting Discards by ([0-9]+(?:[.,][0-9]+)?)\\.$",
+    "pt": "Aumenta os descartes iniciais em $1.",
+    "contexto": "RefHonourStatBonus.GetToolTipText"
+  },
+  {
+    "en": "^Increase Rack Size by ([0-9]+(?:[.,][0-9]+)?)\\.$",
+    "pt": "Aumenta o tamanho do suporte em $1.",
+    "contexto": "RefHonourStatBonus.GetToolTipText"
+  },
+  {
+    "en": "^Increase (.+) by ([0-9]+(?:[.,][0-9]+)?)\\.$",
+    "pt": "Aumenta $1 em $2.",
+    "contexto": "RefHonourStatBonus / RefRelicStatBonus fallback"
+  },
+  {
+    "en": "^\\+ ([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nCountdown (\\d+):\\n\\rIncrease by (\\d+)\\n\\r1 turn to go$",
+    "pt": "+$1 Multi\r\nContagem $2:\n\rAumenta em $3\n\rFalta 1 turno",
+    "contexto": "RefRelicAdNauseum.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nCountdown (\\d+):\\n\\rIncrease by (\\d+)\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Multi\r\nContagem $2:\n\rAumenta em $3\n\rFaltam $4 turnos",
+    "contexto": "RefRelicAdNauseum.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+(1)(?![0-9]|[.,][0-9]) Points\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Ponto\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+([0-9]+(?:[.,][0-9]+)?) Points\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Pontos\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+([0-9]+(?:[.,][0-9]+)?) Multiplier\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Multi\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+([0-9]+(?:[.,][0-9]+)?) Multi\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Multi\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+([0-9]+(?:[.,][0-9]+)?) Cash\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Dinheiro\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+(1)(?![0-9]|[.,][0-9]) Turns\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Turno\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+([0-9]+(?:[.,][0-9]+)?) Turns\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Turnos\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+(1)(?![0-9]|[.,][0-9]) Discards\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Descarte\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^The next ([^\\s]+) gives \\+([0-9]+(?:[.,][0-9]+)?) Discards\\nThen letter changes to next letter and bonus increases by (\\d+) until end of match$",
+    "pt": "O próximo $1 dá +$2 Descartes\nDepois muda para a próxima letra e o bônus aumenta em $3 até o fim da partida",
+    "contexto": "RefRelicAlphabetSoup.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\n\\rGain \\+(1)(?![0-9]|[.,][0-9]) Points for each blueprint bought$",
+    "pt": "+$1 Ponto\n\rGanhe +$2 Ponto para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\n\\rGain \\+(\\d+) Points for each blueprint bought$",
+    "pt": "+$1 Ponto\n\rGanhe +$2 Pontos para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Points\\n\\rGain \\+(1)(?![0-9]|[.,][0-9]) Points for each blueprint bought$",
+    "pt": "+$1 Pontos\n\rGanhe +$2 Ponto para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Points\\n\\rGain \\+(\\d+) Points for each blueprint bought$",
+    "pt": "+$1 Pontos\n\rGanhe +$2 Pontos para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multiplier\\n\\rGain \\+(\\d+) Multiplier for each blueprint bought$",
+    "pt": "+$1 Multi\n\rGanhe +$2 Multi para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\n\\rGain \\+(\\d+) Multi for each blueprint bought$",
+    "pt": "+$1 Multi\n\rGanhe +$2 Multi para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Cash\\n\\rGain \\+(\\d+) Cash for each blueprint bought$",
+    "pt": "+$1 Dinheiro\n\rGanhe +$2 Dinheiro para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\n\\rGain \\+(1)(?![0-9]|[.,][0-9]) Turns for each blueprint bought$",
+    "pt": "+$1 Turno\n\rGanhe +$2 Turno para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\n\\rGain \\+(\\d+) Turns for each blueprint bought$",
+    "pt": "+$1 Turno\n\rGanhe +$2 Turnos para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Turns\\n\\rGain \\+(1)(?![0-9]|[.,][0-9]) Turns for each blueprint bought$",
+    "pt": "+$1 Turnos\n\rGanhe +$2 Turno para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Turns\\n\\rGain \\+(\\d+) Turns for each blueprint bought$",
+    "pt": "+$1 Turnos\n\rGanhe +$2 Turnos para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\n\\rGain \\+(1)(?![0-9]|[.,][0-9]) Discards for each blueprint bought$",
+    "pt": "+$1 Descarte\n\rGanhe +$2 Descarte para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\n\\rGain \\+(\\d+) Discards for each blueprint bought$",
+    "pt": "+$1 Descarte\n\rGanhe +$2 Descartes para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Discards\\n\\rGain \\+(1)(?![0-9]|[.,][0-9]) Discards for each blueprint bought$",
+    "pt": "+$1 Descartes\n\rGanhe +$2 Descarte para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Discards\\n\\rGain \\+(\\d+) Discards for each blueprint bought$",
+    "pt": "+$1 Descartes\n\rGanhe +$2 Descartes para cada projeto comprado",
+    "contexto": "RefRelicArchitectsNotebook.GetToolTipText"
+  },
+  {
+    "en": "^x1 multi\\. Increases by 1 for each different badge you own\\n\\rx(\\d+)$",
+    "pt": "x1 Multi. Aumenta em 1 para cada tipo diferente de insígnia que você possui\n\rx$1",
+    "contexto": "RefRelicBadgeSash.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) each time you sell something$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você vende algo",
+    "contexto": "RefRelicBearAndBull.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) each time you play a Bingo$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você faz um Bingo",
+    "contexto": "RefRelicBingoCard.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) each time you reroll the shop$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você renova a loja",
+    "contexto": "RefRelicBlender.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Points equal to number of tiles within (1)(?![0-9]|[.,][0-9]) of the star$",
+    "pt": "Ganhe +Pontos igual ao número de peças a até $1 casa da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Points equal to number of tiles within (\\d+) of the star$",
+    "pt": "Ganhe +Pontos igual ao número de peças a até $1 casas da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multiplier equal to number of tiles within (1)(?![0-9]|[.,][0-9]) of the star$",
+    "pt": "Ganhe +Multi igual ao número de peças a até $1 casa da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multiplier equal to number of tiles within (\\d+) of the star$",
+    "pt": "Ganhe +Multi igual ao número de peças a até $1 casas da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of tiles within (1)(?![0-9]|[.,][0-9]) of the star$",
+    "pt": "Ganhe +Multi igual ao número de peças a até $1 casa da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of tiles within (\\d+) of the star$",
+    "pt": "Ganhe +Multi igual ao número de peças a até $1 casas da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Cash equal to number of tiles within (1)(?![0-9]|[.,][0-9]) of the star$",
+    "pt": "Ganhe +Dinheiro igual ao número de peças a até $1 casa da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Cash equal to number of tiles within (\\d+) of the star$",
+    "pt": "Ganhe +Dinheiro igual ao número de peças a até $1 casas da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Turns equal to number of tiles within (1)(?![0-9]|[.,][0-9]) of the star$",
+    "pt": "Ganhe +Turnos igual ao número de peças a até $1 casa da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Turns equal to number of tiles within (\\d+) of the star$",
+    "pt": "Ganhe +Turnos igual ao número de peças a até $1 casas da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Discards equal to number of tiles within (1)(?![0-9]|[.,][0-9]) of the star$",
+    "pt": "Ganhe +Descartes igual ao número de peças a até $1 casa da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Discards equal to number of tiles within (\\d+) of the star$",
+    "pt": "Ganhe +Descartes igual ao número de peças a até $1 casas da estrela",
+    "contexto": "RefRelicBullsEye.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Ponto para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Ponto",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Points$",
+    "pt": "+$1 Ponto para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Pontos",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Pontos para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Ponto",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Points$",
+    "pt": "+$1 Pontos para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Pontos",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Multiplier$",
+    "pt": "+$1 Multi para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Multi",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Multi$",
+    "pt": "+$1 Multi para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Multi",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Cash$",
+    "pt": "+$1 Dinheiro para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Dinheiro",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turno para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Turno",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Turns$",
+    "pt": "+$1 Turno para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Turnos",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turnos para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Turno",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Turns$",
+    "pt": "+$1 Turnos para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Turnos",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descarte para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Descarte",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Discards$",
+    "pt": "+$1 Descarte para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Descartes",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descartes para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Descarte",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each different tile count played this match\\n Counts Played:(.*)\\n Currently: \\+(\\d+) Discards$",
+    "pt": "+$1 Descartes para cada quantidade diferente de peças jogadas nesta partida\n Quantidades jogadas:$2\n Atual: +$3 Descartes",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each different tile count played this match$",
+    "pt": "+$1 Ponto para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each different tile count played this match$",
+    "pt": "+$1 Pontos para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each different tile count played this match$",
+    "pt": "+$1 Multi para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each different tile count played this match$",
+    "pt": "+$1 Multi para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each different tile count played this match$",
+    "pt": "+$1 Dinheiro para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each different tile count played this match$",
+    "pt": "+$1 Turno para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each different tile count played this match$",
+    "pt": "+$1 Turnos para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each different tile count played this match$",
+    "pt": "+$1 Descarte para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each different tile count played this match$",
+    "pt": "+$1 Descartes para cada quantidade diferente de peças jogadas nesta partida",
+    "contexto": "RefRelicBullyDarts.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have played (\\d+) Boons\\n\\rActive!$",
+    "pt": "Ganhe x$1 Multi após usar $2 dádivas\n\rAtiva!",
+    "contexto": "RefRelicCelticCross.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have played (\\d+) Boons\\n\\r([0-9]+(?:[.,][0-9]+)?) to go$",
+    "pt": "Ganhe x$1 Multi após usar $2 dádivas\n\rFaltam $3",
+    "contexto": "RefRelicCelticCross.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have played (\\d+) Boons$",
+    "pt": "Ganhe x$1 Multi após usar $2 dádivas",
+    "contexto": "RefRelicCelticCross.GetToolTipText"
+  },
+  {
+    "en": "^When you spell the word:\\n(.+)\\ngain \\+(1)(?![0-9]|[.,][0-9]) (.+) badges\\nThen the target word changes$",
+    "pt": "Ao formar a palavra:\n$1\nganhe +$2 insígnia de $3\nDepois a palavra-alvo muda",
+    "contexto": "RefRelicChecklist.GetToolTipText (com palavra)"
+  },
+  {
+    "en": "^When you spell the word:\\n(.+)\\ngain \\+(\\d+) (.+) badges\\nThen the target word changes$",
+    "pt": "Ao formar a palavra:\n$1\nganhe +$2 insígnias de $3\nDepois a palavra-alvo muda",
+    "contexto": "RefRelicChecklist.GetToolTipText (com palavra)"
+  },
+  {
+    "en": "^When you spell the target word gain \\+(1)(?![0-9]|[.,][0-9]) (.+) badges\\nThen the target word changes$",
+    "pt": "Ao formar a palavra-alvo, ganhe +$1 insígnia de $2\nDepois a palavra-alvo muda",
+    "contexto": "RefRelicChecklist.GetToolTipText (sem palavra)"
+  },
+  {
+    "en": "^When you spell the target word gain \\+(\\d+) (.+) badges\\nThen the target word changes$",
+    "pt": "Ao formar a palavra-alvo, ganhe +$1 insígnias de $2\nDepois a palavra-alvo muda",
+    "contexto": "RefRelicChecklist.GetToolTipText (sem palavra)"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\rSacrifice Clone and create a copy of a random Relic\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\rSacrifique o Clone e crie uma cópia de uma relíquia aleatória\n\rFalta 1 turno",
+    "contexto": "RefRelicClone.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\rSacrifice Clone and create a copy of a random Relic\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\rSacrifique o Clone e crie uma cópia de uma relíquia aleatória\n\rFaltam $2 turnos",
+    "contexto": "RefRelicClone.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi\\n\\rCountdown (\\d+):\\n\\r(-?\\d+) Multi\\n\\r1 turn to go$",
+    "pt": "+$1 Multi\n\rContagem $2:\n\r$3 Multi\n\rFalta 1 turno",
+    "contexto": "RefRelicComedyAndTragedy.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi\\n\\rCountdown (\\d+):\\n\\r(-?\\d+) Multi\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Multi\n\rContagem $2:\n\r$3 Multi\n\rFaltam $4 turnos",
+    "contexto": "RefRelicComedyAndTragedy.GetToolTipText"
+  },
+  {
+    "en": "^Copies the next Item\\n\\rCopying: (.+)$",
+    "pt": "Copia o próximo item\n\rCopiando: $1",
+    "contexto": "RefRelicCopyCat.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(1)(?![0-9]|[.,][0-9]) Points\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Ponto\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Points\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Pontos\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Multiplier\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Multi\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Multi\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Multi\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(1)(?![0-9]|[.,][0-9]) Turns\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Turno\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Turns\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Turnos\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(1)(?![0-9]|[.,][0-9]) Discards\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Descarte\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Discards\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\r+$2 Descartes\n\rFalta 1 turno",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(1)(?![0-9]|[.,][0-9]) Points\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Ponto\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Points\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Pontos\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Multiplier\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Multi\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Multi\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Multi\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Dinheiro\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(1)(?![0-9]|[.,][0-9]) Turns\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Turno\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Turns\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Turnos\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(1)(?![0-9]|[.,][0-9]) Discards\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Descarte\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\r\\+(\\d+) Discards\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\r+$2 Descartes\n\rFaltam $3 turnos",
+    "contexto": "RefRelicCountDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each Boon held$",
+    "pt": "+$1 Ponto para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each Boon held$",
+    "pt": "+$1 Pontos para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each Boon held$",
+    "pt": "+$1 Multi para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each Boon held$",
+    "pt": "+$1 Multi para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each Boon held$",
+    "pt": "+$1 Dinheiro para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each Boon held$",
+    "pt": "+$1 Turno para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each Boon held$",
+    "pt": "+$1 Turnos para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each Boon held$",
+    "pt": "+$1 Descarte para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each Boon held$",
+    "pt": "+$1 Descartes para cada dádiva em sua posse",
+    "contexto": "RefRelicCountYourBlessings.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\n\\rCountdown (\\d+):\\n\\r Increase by 1 \\n\\r1 turn to go$",
+    "pt": "x$1 Multi\n\rContagem $2:\n\r Aumenta em 1 \n\rFalta 1 turno",
+    "contexto": "RefRelicDaBomb.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\n\\rCountdown (\\d+):\\n\\r Increase by 1 \\n\\r(\\d+) turns to go$",
+    "pt": "x$1 Multi\n\rContagem $2:\n\r Aumenta em 1 \n\rFaltam $3 turnos",
+    "contexto": "RefRelicDaBomb.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\n\\rAt the start of each match eats the next Relic and increase x Multi by 0\\.5\\n\\rEating: (.+)$",
+    "pt": "x$1 Multi\n\rNo início de cada partida, devora a próxima relíquia e aumenta x Multi em 0,5\n\rDevorando: $2",
+    "contexto": "RefRelicDentures.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\n\\rAt the start of each match eats the next Relic and increase x Multi by 0\\.5$",
+    "pt": "x$1 Multi\n\rNo início de cada partida, devora a próxima relíquia e aumenta x Multi em 0,5",
+    "contexto": "RefRelicDentures.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points on your first turn$",
+    "pt": "+$1 Ponto no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points on your first turn$",
+    "pt": "+$1 Pontos no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier on your first turn$",
+    "pt": "+$1 Multi no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi on your first turn$",
+    "pt": "+$1 Multi no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash on your first turn$",
+    "pt": "+$1 Dinheiro no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns on your first turn$",
+    "pt": "+$1 Turno no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns on your first turn$",
+    "pt": "+$1 Turnos no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards on your first turn$",
+    "pt": "+$1 Descarte no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards on your first turn$",
+    "pt": "+$1 Descartes no seu primeiro turno",
+    "contexto": "RefRelicEarlyBird.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\rSacrifice Egg and create a random rare Relic\\n\\r1 turn to go$",
+    "pt": "Contagem $1:\n\rSacrifique o Ovo e crie uma relíquia rara aleatória\n\rFalta 1 turno",
+    "contexto": "RefRelicEgg.GetToolTipText"
+  },
+  {
+    "en": "^Countdown (\\d+):\\n\\rSacrifice Egg and create a random rare Relic\\n\\r(\\d+) turns to go$",
+    "pt": "Contagem $1:\n\rSacrifique o Ovo e crie uma relíquia rara aleatória\n\rFaltam $2 turnos",
+    "contexto": "RefRelicEgg.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) Points for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Ponto para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Points for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Pontos para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Multiplier for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Multi para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Multi for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Multi para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Cash for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Dinheiro para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) Turns for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Turno para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Turns for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Turnos para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) Discards for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Descarte para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Discards for each Encyclopaedia you own$",
+    "pt": "Cada $1 dá +$2 Descartes para cada Enciclopédia que você possui",
+    "contexto": "RefRelicEncyclopedia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?(1)(?![0-9]|[.,][0-9]) Points\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Ponto\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Points\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Pontos\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Multiplier\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Multi\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Multi\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Cash\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Dinheiro\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?(1)(?![0-9]|[.,][0-9]) Turns\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Turno\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Turns\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Turnos\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?(1)(?![0-9]|[.,][0-9]) Discards\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Descarte\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^\\+ ?([0-9]+(?:[.,][0-9]+)?) Discards\\r\\nIncreases by (\\d+) for every word you play without an E\\r\\nResets to zero when you play an E$",
+    "pt": "+$1 Descartes\r\nAumenta em $2 para cada palavra jogada sem a letra E\r\nZera quando você joga um E",
+    "contexto": "RefRelicEpsilonphobia.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have discarded (1)(?![0-9]|[.,][0-9]) tiles\\n\\rActive!$",
+    "pt": "Ganhe x$1 Multi após descartar $2 peça\n\rAtiva!",
+    "contexto": "RefRelicFidgetSpinner.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have discarded (\\d+) tiles\\n\\rActive!$",
+    "pt": "Ganhe x$1 Multi após descartar $2 peças\n\rAtiva!",
+    "contexto": "RefRelicFidgetSpinner.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have discarded (1)(?![0-9]|[.,][0-9]) tiles\\n\\r([0-9]+(?:[.,][0-9]+)?) to go$",
+    "pt": "Ganhe x$1 Multi após descartar $2 peça\n\rFaltam $3",
+    "contexto": "RefRelicFidgetSpinner.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have discarded (\\d+) tiles\\n\\r([0-9]+(?:[.,][0-9]+)?) to go$",
+    "pt": "Ganhe x$1 Multi após descartar $2 peças\n\rFaltam $3",
+    "contexto": "RefRelicFidgetSpinner.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have discarded (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "Ganhe x$1 Multi após descartar $2 peça",
+    "contexto": "RefRelicFidgetSpinner.GetToolTipText"
+  },
+  {
+    "en": "^Get x([0-9]+(?:[.,][0-9]+)?) Multi once you have discarded (\\d+) tiles$",
+    "pt": "Ganhe x$1 Multi após descartar $2 peças",
+    "contexto": "RefRelicFidgetSpinner.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Points for each different type of badge you have\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +$1 Ponto para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Points for each different type of badge you have\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +$1 Ponto para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Points for each different type of badge you have\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +$1 Pontos para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Points for each different type of badge you have\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +$1 Pontos para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Multiplier for each different type of badge you have\\n\\rCurrently \\+(\\d+) Multiplier$",
+    "pt": "Ganhe +$1 Multi para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Multi for each different type of badge you have\\n\\rCurrently \\+(\\d+) Multi$",
+    "pt": "Ganhe +$1 Multi para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Cash for each different type of badge you have\\n\\rCurrently \\+(\\d+) Cash$",
+    "pt": "Ganhe +$1 Dinheiro para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Dinheiro",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Turns for each different type of badge you have\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +$1 Turno para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Turns for each different type of badge you have\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +$1 Turno para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Turns for each different type of badge you have\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +$1 Turnos para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Turns for each different type of badge you have\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +$1 Turnos para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Discards for each different type of badge you have\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +$1 Descarte para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Discards for each different type of badge you have\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +$1 Descarte para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Discards for each different type of badge you have\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +$1 Descartes para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Discards for each different type of badge you have\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +$1 Descartes para cada tipo diferente de insígnia que você possui\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicHammerAndChisel.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you have no Discards remaining$",
+    "pt": "+$1 Ponto quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you have no Discards remaining$",
+    "pt": "+$1 Pontos quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you have no Discards remaining$",
+    "pt": "+$1 Multi quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you have no Discards remaining$",
+    "pt": "+$1 Multi quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you have no Discards remaining$",
+    "pt": "+$1 Dinheiro quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you have no Discards remaining$",
+    "pt": "+$1 Turno quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you have no Discards remaining$",
+    "pt": "+$1 Turnos quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you have no Discards remaining$",
+    "pt": "+$1 Descarte quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you have no Discards remaining$",
+    "pt": "+$1 Descartes quando não tiver mais descartes",
+    "contexto": "RefRelicHellBent.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you win a match in one turn$",
+    "pt": "+$1 Dinheiro ao vencer uma partida em um turno",
+    "contexto": "RefRelicHoleInOne.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each owned !\\n\\rCurrently: \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Ponto para cada ! que você possui\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each owned !\\n\\rCurrently: \\+(\\d+) Points$",
+    "pt": "+$1 Ponto para cada ! que você possui\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each owned !\\n\\rCurrently: \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Pontos para cada ! que você possui\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each owned !\\n\\rCurrently: \\+(\\d+) Points$",
+    "pt": "+$1 Pontos para cada ! que você possui\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each owned !\\n\\rCurrently: \\+(\\d+) Multiplier$",
+    "pt": "+$1 Multi para cada ! que você possui\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each owned !\\n\\rCurrently: \\+(\\d+) Multi$",
+    "pt": "+$1 Multi para cada ! que você possui\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each owned !\\n\\rCurrently: \\+(\\d+) Cash$",
+    "pt": "+$1 Dinheiro para cada ! que você possui\n\rAtual: +$2 Dinheiro",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each owned !\\n\\rCurrently: \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turno para cada ! que você possui\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each owned !\\n\\rCurrently: \\+(\\d+) Turns$",
+    "pt": "+$1 Turno para cada ! que você possui\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each owned !\\n\\rCurrently: \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turnos para cada ! que você possui\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each owned !\\n\\rCurrently: \\+(\\d+) Turns$",
+    "pt": "+$1 Turnos para cada ! que você possui\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each owned !\\n\\rCurrently: \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descarte para cada ! que você possui\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each owned !\\n\\rCurrently: \\+(\\d+) Discards$",
+    "pt": "+$1 Descarte para cada ! que você possui\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each owned !\\n\\rCurrently: \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descartes para cada ! que você possui\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each owned !\\n\\rCurrently: \\+(\\d+) Discards$",
+    "pt": "+$1 Descartes para cada ! que você possui\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicHyperbole.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) each time you play exactly 4 tiles$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você joga exatamente 4 peças",
+    "contexto": "RefRelicHyperCube.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Ponto\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Points\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Pontos\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multiplier\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Multi\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Multi\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Cash\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Dinheiro\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Turno\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Turns\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Turnos\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Descarte\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Discards\\n Grows by (\\d+) when you win with a bronze medal without giving up$",
+    "pt": "+$1 Descartes\n Cresce em $2 ao vencer com medalha de bronze sem desistir",
+    "contexto": "RefRelicJustInTime.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) each time you play a tile with a Stamp and then removes the Stamp$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você joga uma peça com carimbo e remove o carimbo",
+    "contexto": "RefRelicLeech.GetToolTipText"
+  },
+  {
+    "en": "^Each (?:bowl letter|letra fechada):\\n(.+)\\n gives \\+(1)(?![0-9]|[.,][0-9]) (.+) badges$",
+    "pt": "Cada letra fechada:\n$1\n dá +$2 insígnia de $3",
+    "contexto": "RefRelicLetterBadge.GetToolTipText (SnowBall)"
+  },
+  {
+    "en": "^Each (?:bowl letter|letra fechada):\\n(.+)\\n gives \\+(\\d+) (.+) badges$",
+    "pt": "Cada letra fechada:\n$1\n dá +$2 insígnias de $3",
+    "contexto": "RefRelicLetterBadge.GetToolTipText (SnowBall)"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) (.+) badges$",
+    "pt": "Cada $1 dá +$2 insígnia de $3",
+    "contexto": "RefRelicLetterBadge.GetToolTipText (LuckyDice)"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) (.+) badges$",
+    "pt": "Cada $1 dá +$2 insígnias de $3",
+    "contexto": "RefRelicLetterBadge.GetToolTipText (LuckyDice)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada vogal dá +$1 Ponto",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(\\d+) Points$",
+    "pt": "Cada vogal dá +$1 Pontos",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(\\d+) Multiplier$",
+    "pt": "Cada vogal dá +$1 Multi",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(\\d+) Multi$",
+    "pt": "Cada vogal dá +$1 Multi",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(\\d+) Cash$",
+    "pt": "Cada vogal dá +$1 Dinheiro",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada vogal dá +$1 Turno",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(\\d+) Turns$",
+    "pt": "Cada vogal dá +$1 Turnos",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada vogal dá +$1 Descarte",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:vowel|vogal) gives \\+(\\d+) Discards$",
+    "pt": "Cada vogal dá +$1 Descartes",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Vowelocity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada consoante dá +$1 Ponto",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(\\d+) Points$",
+    "pt": "Cada consoante dá +$1 Pontos",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(\\d+) Multiplier$",
+    "pt": "Cada consoante dá +$1 Multi",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(\\d+) Multi$",
+    "pt": "Cada consoante dá +$1 Multi",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(\\d+) Cash$",
+    "pt": "Cada consoante dá +$1 Dinheiro",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada consoante dá +$1 Turno",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(\\d+) Turns$",
+    "pt": "Cada consoante dá +$1 Turnos",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada consoante dá +$1 Descarte",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:consonant|consoante) gives \\+(\\d+) Discards$",
+    "pt": "Cada consoante dá +$1 Descartes",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Continuity)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada letra dá +$1 Ponto",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(\\d+) Points$",
+    "pt": "Cada letra dá +$1 Pontos",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(\\d+) Multiplier$",
+    "pt": "Cada letra dá +$1 Multi",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(\\d+) Multi$",
+    "pt": "Cada letra dá +$1 Multi",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(\\d+) Cash$",
+    "pt": "Cada letra dá +$1 Dinheiro",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada letra dá +$1 Turno",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(\\d+) Turns$",
+    "pt": "Cada letra dá +$1 Turnos",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada letra dá +$1 Descarte",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each (?:letter|letra) gives \\+(\\d+) Discards$",
+    "pt": "Cada letra dá +$1 Descartes",
+    "contexto": "RefRelicLetterBonus.GetToolTipText (Encarta)"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada peça carimbada dá +$1 Ponto",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(\\d+) Points$",
+    "pt": "Cada peça carimbada dá +$1 Pontos",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Ponto",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(\\d+) Points$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Pontos",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada peça de $1 ponto dá +$2 Ponto",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Points$",
+    "pt": "Cada peça de $1 ponto dá +$2 Pontos",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada peça de $1 pontos dá +$2 Ponto",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Points$",
+    "pt": "Cada peça de $1 pontos dá +$2 Pontos",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada $1 dá +$2 Ponto",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Points$",
+    "pt": "Cada $1 dá +$2 Pontos",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(\\d+) Multiplier$",
+    "pt": "Cada peça carimbada dá +$1 Multi",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(\\d+) Multiplier$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Multi",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Multiplier$",
+    "pt": "Cada peça de $1 ponto dá +$2 Multi",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Multiplier$",
+    "pt": "Cada peça de $1 pontos dá +$2 Multi",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Multiplier$",
+    "pt": "Cada $1 dá +$2 Multi",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(\\d+) Multi$",
+    "pt": "Cada peça carimbada dá +$1 Multi",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(\\d+) Multi$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Multi",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Multi$",
+    "pt": "Cada peça de $1 ponto dá +$2 Multi",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Multi$",
+    "pt": "Cada peça de $1 pontos dá +$2 Multi",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Multi$",
+    "pt": "Cada $1 dá +$2 Multi",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(\\d+) Cash$",
+    "pt": "Cada peça carimbada dá +$1 Dinheiro",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(\\d+) Cash$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Dinheiro",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Cash$",
+    "pt": "Cada peça de $1 ponto dá +$2 Dinheiro",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Cash$",
+    "pt": "Cada peça de $1 pontos dá +$2 Dinheiro",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Cash$",
+    "pt": "Cada $1 dá +$2 Dinheiro",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada peça carimbada dá +$1 Turno",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(\\d+) Turns$",
+    "pt": "Cada peça carimbada dá +$1 Turnos",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Turno",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(\\d+) Turns$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Turnos",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada peça de $1 ponto dá +$2 Turno",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Turns$",
+    "pt": "Cada peça de $1 ponto dá +$2 Turnos",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada peça de $1 pontos dá +$2 Turno",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Turns$",
+    "pt": "Cada peça de $1 pontos dá +$2 Turnos",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada $1 dá +$2 Turno",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Turns$",
+    "pt": "Cada $1 dá +$2 Turnos",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada peça carimbada dá +$1 Descarte",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each Stamped tile gives \\+(\\d+) Discards$",
+    "pt": "Cada peça carimbada dá +$1 Descartes",
+    "contexto": "RefRelicPennyBlack.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Descarte",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on a Stickered square gives \\+(\\d+) Discards$",
+    "pt": "Cada peça jogada em uma casa com adesivo dá +$1 Descartes",
+    "contexto": "RefRelicSquareBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada peça de $1 ponto dá +$2 Descarte",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Discards$",
+    "pt": "Cada peça de $1 ponto dá +$2 Descartes",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada peça de $1 pontos dá +$2 Descarte",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Discards$",
+    "pt": "Cada peça de $1 pontos dá +$2 Descartes",
+    "contexto": "RefRelicTilePointsBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada $1 dá +$2 Descarte",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each (.+) gives \\+(\\d+) Discards$",
+    "pt": "Cada $1 dá +$2 Descartes",
+    "contexto": "RefRelicLetterBonus / RefRelicLuckyWheel"
+  },
+  {
+    "en": "^Each (.+) gives x(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada $1 dá x$2 Ponto",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x([0-9]+(?:[.,][0-9]+)?) Points$",
+    "pt": "Cada $1 dá x$2 Pontos",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x([0-9]+(?:[.,][0-9]+)?) Multiplier$",
+    "pt": "Cada $1 dá x$2 Multi",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "Cada $1 dá x$2 Multi",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x([0-9]+(?:[.,][0-9]+)?) Cash$",
+    "pt": "Cada $1 dá x$2 Dinheiro",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Cada $1 dá x$2 Turno",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x([0-9]+(?:[.,][0-9]+)?) Turns$",
+    "pt": "Cada $1 dá x$2 Turnos",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Cada $1 dá x$2 Descarte",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) gives x([0-9]+(?:[.,][0-9]+)?) Discards$",
+    "pt": "Cada $1 dá x$2 Descartes",
+    "contexto": "RefRelicLetterMultiplyBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Ponto\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Pontos\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Multi\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Multi\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Dinheiro\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Turno\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Turnos\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Descarte\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards\\r\\nWhen you have 2 (.+) Relics, they merge into (.+)$",
+    "pt": "+$1 Descartes\r\nQuando tiver 2 relíquias $2, elas se fundem em $3",
+    "contexto": "RefRelicLetterMon.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each tile in the same row or column as the star$",
+    "pt": "+$1 Ponto para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each tile in the same row or column as the star$",
+    "pt": "+$1 Pontos para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each tile in the same row or column as the star$",
+    "pt": "+$1 Multi para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each tile in the same row or column as the star$",
+    "pt": "+$1 Multi para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each tile in the same row or column as the star$",
+    "pt": "+$1 Dinheiro para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each tile in the same row or column as the star$",
+    "pt": "+$1 Turno para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each tile in the same row or column as the star$",
+    "pt": "+$1 Turnos para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each tile in the same row or column as the star$",
+    "pt": "+$1 Descarte para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each tile in the same row or column as the star$",
+    "pt": "+$1 Descartes para cada peça na mesma linha ou coluna da estrela",
+    "contexto": "RefRelicLoneStar.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi, when you have (\\d+) or more Stamped tiles$",
+    "pt": "x$1 Multi quando você tiver $2 ou mais peças carimbadas",
+    "contexto": "RefRelicMailBag.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) (.+) badges at the start of each match$",
+    "pt": "+$1 insígnia de $2 no início de cada partida",
+    "contexto": "RefRelicMatchStartBadge.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) (.+) badges at the start of each match$",
+    "pt": "+$1 insígnias de $2 no início de cada partida",
+    "contexto": "RefRelicMatchStartBadge.GetToolTipText"
+  },
+  {
+    "en": "^Add ([0-9]+(?:[.,][0-9]+)?) (.+) to your bag at the start of each match$",
+    "pt": "Adicione $1 $2 ao seu saco no início de cada partida",
+    "contexto": "RefRelicMatchStartTile.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\n\\rReduced by 1 for each tile played$",
+    "pt": "x$1 Multi\n\rReduz em 1 para cada peça jogada",
+    "contexto": "RefRelicMinimalism.GetToolTipText"
+  },
+  {
+    "en": "^Doubles the number of (.+) badges at the start of each match$",
+    "pt": "Dobra a quantidade de insígnias de $1 no início de cada partida",
+    "contexto": "RefRelicMitosis.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by 0\\.1 each time you play exactly (1)(?![0-9]|[.,][0-9]) tiles\\nTarget changes at the start of each match$",
+    "pt": "x$1 Multi\r\nAumenta em 0,1 cada vez que você joga exatamente $2 peça\nA meta muda no início de cada partida",
+    "contexto": "RefRelicNumberWang.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by 0\\.1 each time you play exactly ([0-9]+(?:[.,][0-9]+)?) tiles\\nTarget changes at the start of each match$",
+    "pt": "x$1 Multi\r\nAumenta em 0,1 cada vez que você joga exatamente $2 peças\nA meta muda no início de cada partida",
+    "contexto": "RefRelicNumberWang.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points \\n\\rDoubles every time you discard a tile\\n\\rResets after each turn\\n\\rMax (\\d+)$",
+    "pt": "+$1 Ponto \n\rDobra toda vez que você descarta uma peça\n\rZera após cada turno\n\rMáx. $2",
+    "contexto": "RefRelicOneMansTrash.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Points \\n\\rDoubles every time you discard a tile\\n\\rResets after each turn\\n\\rMax (\\d+)$",
+    "pt": "+$1 Pontos \n\rDobra toda vez que você descarta uma peça\n\rZera após cada turno\n\rMáx. $2",
+    "contexto": "RefRelicOneMansTrash.GetToolTipText"
+  },
+  {
+    "en": "^Each tile on the board permanently gains \\+(1)(?![0-9]|[.,][0-9]) Point each turn$",
+    "pt": "Cada peça no tabuleiro ganha permanentemente +$1 Ponto por turno",
+    "contexto": "RefRelicOvergrownTerrarium.GetToolTipText"
+  },
+  {
+    "en": "^Each tile on the board permanently gains \\+(\\d+) Point each turn$",
+    "pt": "Cada peça no tabuleiro ganha permanentemente +$1 Pontos por turno",
+    "contexto": "RefRelicOvergrownTerrarium.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Points equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +$1 Ponto para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Points equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +$1 Ponto para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Points equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +$1 Pontos para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Points equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +$1 Pontos para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Multiplier equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Multiplier$",
+    "pt": "Ganhe +$1 Multi para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Multi equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Multi$",
+    "pt": "Ganhe +$1 Multi para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Cash equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Cash$",
+    "pt": "Ganhe +$1 Dinheiro para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Dinheiro",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Turns equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +$1 Turno para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Turns equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +$1 Turno para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Turns equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +$1 Turnos para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Turns equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +$1 Turnos para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Discards equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +$1 Descarte para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Discards equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +$1 Descarte para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Discards equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +$1 Descartes para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Discards equal to number of Stamps on board or in your bag\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +$1 Descartes para cada carimbo no tabuleiro ou no seu saco\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicPaintByNumbers.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Ponto para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Ponto",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Points$",
+    "pt": "+$1 Ponto para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Pontos",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Pontos para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Ponto",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Points$",
+    "pt": "+$1 Pontos para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Pontos",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Multiplier$",
+    "pt": "+$1 Multi para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Multi",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Multi$",
+    "pt": "+$1 Multi para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Multi",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Cash$",
+    "pt": "+$1 Dinheiro para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Dinheiro",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turno para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Turno",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Turns$",
+    "pt": "+$1 Turno para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Turnos",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turnos para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Turno",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Turns$",
+    "pt": "+$1 Turnos para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Turnos",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descarte para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Descarte",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Discards$",
+    "pt": "+$1 Descarte para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Descartes",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descartes para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Descarte",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each different letter played this match\\. Resets whenever you play a duplicate\\.\\n Letters Played:(.*)\\n Currently:\\n\\+(\\d+) Discards$",
+    "pt": "+$1 Descartes para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.\n Letras jogadas:$2\n Atual:\n+$3 Descartes",
+    "contexto": "RefRelicPangram.GetToolTipText (em partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Ponto para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Pontos para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Multi para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Multi para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Dinheiro para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Turno para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Turnos para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Descarte para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each different letter played this match\\. Resets whenever you play a duplicate\\.$",
+    "pt": "+$1 Descartes para cada letra diferente jogada nesta partida. Zera se jogar uma repetida.",
+    "contexto": "RefRelicPangram.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash per Discard when you win a match$",
+    "pt": "+$1 Dinheiro por descarte restante ao vencer uma partida",
+    "contexto": "RefRelicParsimony.GetToolTipText"
+  },
+  {
+    "en": "^If you have at least (\\d+) Stickers then  x([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "Se você tiver ao menos $1 adesivos, ganhe x$2 Multi",
+    "contexto": "RefRelicPatchwork.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Ponto",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Pontos",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(\\d+) Multiplier$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Multi",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(\\d+) Multi$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Multi",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(\\d+) Cash$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Dinheiro",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Turno",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Turnos",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Descarte",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+ Multi equal to number of permanent Stickers added to board\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +Multi igual ao número de adesivos permanentes no tabuleiro\n\rAtual: +$1 Descartes",
+    "contexto": "RefRelicPhilatelist.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Ponto ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Pontos ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Multi ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Multi ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Dinheiro ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Turno ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Turnos ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Descarte ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play (\\d+) or fewer tiles$",
+    "pt": "+$1 Descartes ao jogar $2 ou menos peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play (\\d+) or more tiles$",
+    "pt": "+$1 Ponto ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play (\\d+) or more tiles$",
+    "pt": "+$1 Pontos ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play (\\d+) or more tiles$",
+    "pt": "+$1 Multi ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play (\\d+) or more tiles$",
+    "pt": "+$1 Multi ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play (\\d+) or more tiles$",
+    "pt": "+$1 Dinheiro ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play (\\d+) or more tiles$",
+    "pt": "+$1 Turno ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play (\\d+) or more tiles$",
+    "pt": "+$1 Turnos ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play (\\d+) or more tiles$",
+    "pt": "+$1 Descarte ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play (\\d+) or more tiles$",
+    "pt": "+$1 Descartes ao jogar $2 ou mais peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Ponto ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Ponto ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Pontos ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Pontos ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Multi ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Multi ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Multi ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Multi ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Dinheiro ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Dinheiro ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Turno ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Turno ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Turnos ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Turnos ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Descarte ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Descarte ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play between  (\\d+) and (1)(?![0-9]|[.,][0-9]) tiles$",
+    "pt": "+$1 Descartes ao jogar entre $2 e $3 peça",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play between  (\\d+) and (\\d+) tiles$",
+    "pt": "+$1 Descartes ao jogar entre $2 e $3 peças",
+    "contexto": "RefRelicPlayTileCountBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each Relic you own$",
+    "pt": "+$1 Ponto para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each Relic you own$",
+    "pt": "+$1 Pontos para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each Relic you own$",
+    "pt": "+$1 Multi para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each Relic you own$",
+    "pt": "+$1 Multi para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each Relic you own$",
+    "pt": "+$1 Dinheiro para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each Relic you own$",
+    "pt": "+$1 Turno para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each Relic you own$",
+    "pt": "+$1 Turnos para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each Relic you own$",
+    "pt": "+$1 Descarte para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each Relic you own$",
+    "pt": "+$1 Descartes para cada relíquia que você possui",
+    "contexto": "RefRelicReliquary.GetToolTipText"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi\\nReduces by ([0-9]+(?:[.,][0-9]+)?) every time you discard a tile$",
+    "pt": "x$1 Multi\nReduz em $2 toda vez que você descarta uma peça",
+    "contexto": "RefRelicSandCastle.GetToolTipText"
+  },
+  {
+    "en": "^\\+ Multi equal to the square of the turns elapsed\\n\\r Currently: \\+([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "+Multi igual ao quadrado dos turnos passados\n\r Atual: +$1 Multi",
+    "contexto": "RefRelicSandTimer.GetToolTipText"
+  },
+  {
+    "en": "^\\+ Multi equal to the square of the turns elapsed$",
+    "pt": "+Multi igual ao quadrado dos turnos passados",
+    "contexto": "RefRelicSandTimer.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each column that has a tile in it$",
+    "pt": "+$1 Ponto para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each column that has a tile in it$",
+    "pt": "+$1 Pontos para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each column that has a tile in it$",
+    "pt": "+$1 Multi para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each column that has a tile in it$",
+    "pt": "+$1 Multi para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each column that has a tile in it$",
+    "pt": "+$1 Dinheiro para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each column that has a tile in it$",
+    "pt": "+$1 Turno para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each column that has a tile in it$",
+    "pt": "+$1 Turnos para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each column that has a tile in it$",
+    "pt": "+$1 Descarte para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each column that has a tile in it$",
+    "pt": "+$1 Descartes para cada coluna com alguma peça",
+    "contexto": "RefRelicSideToSide.GetToolTipText"
+  },
+  {
+    "en": "^Each unstamped tile played on the edge of the board gets a (.+) stamp$",
+    "pt": "Cada peça sem carimbo jogada na borda do tabuleiro ganha um carimbo de $1",
+    "contexto": "RefRelicSilverLining.GetToolTipText"
+  },
+  {
+    "en": "^\\+Points equal to (\\d+) minus the number of tiles played this turn$",
+    "pt": "+Pontos igual a $1 menos o número de peças jogadas neste turno",
+    "contexto": "RefRelicSimplicity.GetToolTipText"
+  },
+  {
+    "en": "^\\+Multiplier equal to (\\d+) minus the number of tiles played this turn$",
+    "pt": "+Multi igual a $1 menos o número de peças jogadas neste turno",
+    "contexto": "RefRelicSimplicity.GetToolTipText"
+  },
+  {
+    "en": "^\\+Multi equal to (\\d+) minus the number of tiles played this turn$",
+    "pt": "+Multi igual a $1 menos o número de peças jogadas neste turno",
+    "contexto": "RefRelicSimplicity.GetToolTipText"
+  },
+  {
+    "en": "^\\+Cash equal to (\\d+) minus the number of tiles played this turn$",
+    "pt": "+Dinheiro igual a $1 menos o número de peças jogadas neste turno",
+    "contexto": "RefRelicSimplicity.GetToolTipText"
+  },
+  {
+    "en": "^\\+Turns equal to (\\d+) minus the number of tiles played this turn$",
+    "pt": "+Turnos igual a $1 menos o número de peças jogadas neste turno",
+    "contexto": "RefRelicSimplicity.GetToolTipText"
+  },
+  {
+    "en": "^\\+Discards equal to (\\d+) minus the number of tiles played this turn$",
+    "pt": "+Descartes igual a $1 menos o número de peças jogadas neste turno",
+    "contexto": "RefRelicSimplicity.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play only one word$",
+    "pt": "+$1 Ponto ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play only one word$",
+    "pt": "+$1 Pontos ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play only one word$",
+    "pt": "+$1 Multi ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play only one word$",
+    "pt": "+$1 Multi ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play only one word$",
+    "pt": "+$1 Dinheiro ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play only one word$",
+    "pt": "+$1 Turno ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play only one word$",
+    "pt": "+$1 Turnos ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play only one word$",
+    "pt": "+$1 Descarte ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play only one word$",
+    "pt": "+$1 Descartes ao jogar apenas uma palavra",
+    "contexto": "RefRelicSingleWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^Once 3 turns have elapsed x([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "Após 3 turnos passarem, ganhe x$1 Multi",
+    "contexto": "RefRelicSleepyHead.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Ponto",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(\\d+) Points$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Pontos",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(\\d+) Multiplier$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Multi",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(\\d+) Multi$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Multi",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(\\d+) Cash$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Dinheiro",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Turno",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(\\d+) Turns$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Turnos",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Descarte",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^When you have less than \\$(\\d+)\\n\\+(\\d+) Discards$",
+    "pt": "Quando tiver menos de $$$1\n+$2 Descartes",
+    "contexto": "RefRelicSocialSecurity.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points per turn elapsed\\n\\r Currently: \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Ponto por turno passado\n\r Atual: +$2 Ponto",
+    "contexto": "RefRelicSproutling.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points per turn elapsed\\n\\r Currently: \\+([0-9]+(?:[.,][0-9]+)?) Points$",
+    "pt": "+$1 Ponto por turno passado\n\r Atual: +$2 Pontos",
+    "contexto": "RefRelicSproutling.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points per turn elapsed\\n\\r Currently: \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Pontos por turno passado\n\r Atual: +$2 Ponto",
+    "contexto": "RefRelicSproutling.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points per turn elapsed\\n\\r Currently: \\+([0-9]+(?:[.,][0-9]+)?) Points$",
+    "pt": "+$1 Pontos por turno passado\n\r Atual: +$2 Pontos",
+    "contexto": "RefRelicSproutling.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points per turn elapsed$",
+    "pt": "+$1 Ponto por turno passado",
+    "contexto": "RefRelicSproutling.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^\\+(\\d+) Points per turn elapsed$",
+    "pt": "+$1 Pontos por turno passado",
+    "contexto": "RefRelicSproutling.GetToolTipText (fora de partida)"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Points for every 2x2 square on the board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +$1 Ponto para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Points for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +$1 Ponto para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Points for every 2x2 square on the board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ganhe +$1 Pontos para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Ponto",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Points for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Points$",
+    "pt": "Ganhe +$1 Pontos para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Pontos",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Multiplier for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Multiplier$",
+    "pt": "Ganhe +$1 Multi para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Multi for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Multi$",
+    "pt": "Ganhe +$1 Multi para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Multi",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Cash for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Cash$",
+    "pt": "Ganhe +$1 Dinheiro para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Dinheiro",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Turns for every 2x2 square on the board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +$1 Turno para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Turns for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +$1 Turno para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Turns for every 2x2 square on the board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ganhe +$1 Turnos para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Turno",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Turns for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Turns$",
+    "pt": "Ganhe +$1 Turnos para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Turnos",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Discards for every 2x2 square on the board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +$1 Descarte para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(1)(?![0-9]|[.,][0-9]) Discards for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +$1 Descarte para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Discards for every 2x2 square on the board\\n\\rCurrently \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ganhe +$1 Descartes para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Descarte",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^Gain \\+(\\d+) Discards for every 2x2 square on the board\\n\\rCurrently \\+(\\d+) Discards$",
+    "pt": "Ganhe +$1 Descartes para cada quadrado 2x2 no tabuleiro\n\rAtual: +$2 Descartes",
+    "contexto": "RefRelicSquaresWithinSquares.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Ponto\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Pontos\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Multi\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Multi\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Dinheiro\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Turno\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Turnos\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Descarte\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r1 turn to go$",
+    "pt": "+$1 Descartes\nContagem $2:\n\r-$3 Dinheiro\n\rFalta 1 turno",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Ponto\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Pontos\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Multi\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Multi\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Dinheiro\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Turno\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Turnos\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Descarte\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards\\nCountdown (\\d+):\\n\\r-(\\d+) Cash\\n\\r(\\d+) turns to go$",
+    "pt": "+$1 Descartes\nContagem $2:\n\r-$3 Dinheiro\n\rFaltam $4 turnos",
+    "contexto": "RefRelicTaxMan.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on your first turn permanently gains \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Cada peça jogada no seu primeiro turno ganha permanentemente +$1 Ponto",
+    "contexto": "RefRelicTerrarium.GetToolTipText"
+  },
+  {
+    "en": "^Each tile played on your first turn permanently gains \\+(\\d+) Points$",
+    "pt": "Cada peça jogada no seu primeiro turno ganha permanentemente +$1 Pontos",
+    "contexto": "RefRelicTerrarium.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points per Discard remaining$",
+    "pt": "+$1 Ponto por descarte restante",
+    "contexto": "RefRelicTheClaw.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points per Discard remaining$",
+    "pt": "+$1 Pontos por descarte restante",
+    "contexto": "RefRelicTheClaw.GetToolTipText"
+  },
+  {
+    "en": "^Each turn add a cursed tile to your bag\\n\\rx([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "A cada turno, adicione uma peça amaldiçoada ao seu saco\n\rx$1 Multi",
+    "contexto": "RefRelicTheContract.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the NE quadrant gives \\+(\\d+) Multi\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante NE dá +$1 Multi\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (NE)"
+  },
+  {
+    "en": "^Each tile in the NE quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante NE dá +$1 Ponto\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (NE)"
+  },
+  {
+    "en": "^Each tile in the NE quadrant gives \\+(\\d+) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante NE dá +$1 Pontos\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (NE)"
+  },
+  {
+    "en": "^Each tile in the NW quadrant gives \\+(\\d+) Multi\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante NO dá +$1 Multi\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (NW)"
+  },
+  {
+    "en": "^Each tile in the NW quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante NO dá +$1 Ponto\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (NW)"
+  },
+  {
+    "en": "^Each tile in the NW quadrant gives \\+(\\d+) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante NO dá +$1 Pontos\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (NW)"
+  },
+  {
+    "en": "^Each tile in the SE quadrant gives \\+(\\d+) Multi\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante SE dá +$1 Multi\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (SE)"
+  },
+  {
+    "en": "^Each tile in the SE quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante SE dá +$1 Ponto\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (SE)"
+  },
+  {
+    "en": "^Each tile in the SE quadrant gives \\+(\\d+) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante SE dá +$1 Pontos\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (SE)"
+  },
+  {
+    "en": "^Each tile in the SW quadrant gives \\+(\\d+) Multi\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante SO dá +$1 Multi\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (SW)"
+  },
+  {
+    "en": "^Each tile in the SW quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante SO dá +$1 Ponto\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (SW)"
+  },
+  {
+    "en": "^Each tile in the SW quadrant gives \\+(\\d+) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante SO dá +$1 Pontos\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText (SW)"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Ponto\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(\\d+) Points\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Pontos\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(\\d+) Multiplier\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Multi\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(\\d+) Multi\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Multi\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(\\d+) Cash\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Dinheiro\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Turns\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Turno\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(\\d+) Turns\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Turnos\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(1)(?![0-9]|[.,][0-9]) Discards\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Descarte\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^Each tile in the correct quadrant gives \\+(\\d+) Discards\\nQuadrant changes each match$",
+    "pt": "Cada peça no quadrante certo dá +$1 Descartes\nO quadrante muda a cada partida",
+    "contexto": "RefRelicTheGlobe.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Ponto para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Pontos para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Multi para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Multi para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Dinheiro para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Turno para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Turnos para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Descarte para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each word that ends with an ing, ed, ish or er$",
+    "pt": "+$1 Descartes para cada palavra terminada em AR, AO, ES ou EM",
+    "contexto": "RefRelicTheMask.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi \\n\\rWhen you discard a tile destroy it(?: instead)? and increase The Maw's Multi by 1$",
+    "pt": "+$1 Multi \n\rAo descartar uma peça, destrua-a e aumente o Multi de A Bocarra em 1",
+    "contexto": "RefRelicTheMaw.GetToolTipText"
+  },
+  {
+    "en": "^Each (.+) makes countdown Relics countdown$",
+    "pt": "Cada $1 faz as relíquias de contagem avançarem",
+    "contexto": "RefRelicTickTock.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Points and \\+(\\d+) Multi$",
+    "pt": "Cada peça de $1 ponto dá +$2 Ponto e +$3 Multi",
+    "contexto": "RefRelicTilePointsScoreAndMulti.GetToolTipText"
+  },
+  {
+    "en": "^Each (1)(?![0-9]|[.,][0-9])-Point tile gives \\+(\\d+) Points and \\+(\\d+) Multi$",
+    "pt": "Cada peça de $1 ponto dá +$2 Pontos e +$3 Multi",
+    "contexto": "RefRelicTilePointsScoreAndMulti.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(1)(?![0-9]|[.,][0-9]) Points and \\+(\\d+) Multi$",
+    "pt": "Cada peça de $1 pontos dá +$2 Ponto e +$3 Multi",
+    "contexto": "RefRelicTilePointsScoreAndMulti.GetToolTipText"
+  },
+  {
+    "en": "^Each (\\d+)-Point tile gives \\+(\\d+) Points and \\+(\\d+) Multi$",
+    "pt": "Cada peça de $1 pontos dá +$2 Pontos e +$3 Multi",
+    "contexto": "RefRelicTilePointsScoreAndMulti.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncreases by (\\d+) each time you play a Boon$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você usa uma dádiva",
+    "contexto": "RefRelicTithingBowl.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Ponto para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Pontos para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Multi para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Multi para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Dinheiro para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Turno para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Turnos para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Descarte para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each pair of opposite board sides you have tiles touching$",
+    "pt": "+$1 Descartes para cada par de bordas opostas do tabuleiro com peças tocando",
+    "contexto": "RefRelicTranscontinental.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Ponto\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Points\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Pontos\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multiplier\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Multi\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Multi\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Cash\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Dinheiro\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Turno\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Turns\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Turnos\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Descarte\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Discards\\nReduces by (\\d+) each turn$",
+    "pt": "+$1 Descartes\nReduz em $2 a cada turno",
+    "contexto": "RefRelicTrendDownBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+([0-9]+(?:[.,][0-9]+)?) Multi\\r\\nIncrease by (\\d+) each time you play just one word$",
+    "pt": "+$1 Multi\r\nAumenta em $2 cada vez que você joga apenas uma palavra",
+    "contexto": "RefRelicUniqueness.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each row that has a tile in it$",
+    "pt": "+$1 Ponto para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each row that has a tile in it$",
+    "pt": "+$1 Pontos para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each row that has a tile in it$",
+    "pt": "+$1 Multi para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each row that has a tile in it$",
+    "pt": "+$1 Multi para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each row that has a tile in it$",
+    "pt": "+$1 Dinheiro para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each row that has a tile in it$",
+    "pt": "+$1 Turno para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each row that has a tile in it$",
+    "pt": "+$1 Turnos para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each row that has a tile in it$",
+    "pt": "+$1 Descarte para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each row that has a tile in it$",
+    "pt": "+$1 Descartes para cada linha com alguma peça",
+    "contexto": "RefRelicUpAndDown.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Ponto",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(\\d+) Points$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Pontos",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(\\d+) Multiplier$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Multi",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(\\d+) Multi$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Multi",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(\\d+) Cash$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Dinheiro",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Turno",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(\\d+) Turns$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Turnos",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Descarte",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^When you discard a Stamped tile, get \\+(\\d+) Discards$",
+    "pt": "Ao descartar uma peça carimbada, ganhe +$1 Descartes",
+    "contexto": "RefRelicUpcycling.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you win a match$",
+    "pt": "+$1 Dinheiro ao vencer uma partida",
+    "contexto": "RefRelicVictoryCash / RefHonourVictoryCash"
+  },
+  {
+    "en": "^When you score more than (1)(?![0-9]|[.,][0-9]) letter Points\\n\\rx([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "Quando fizer mais de $1 ponto de letras\n\rx$2 Multi",
+    "contexto": "RefRelicWig.GetToolTipText"
+  },
+  {
+    "en": "^When you score more than (\\d+) letter Points\\n\\rx([0-9]+(?:[.,][0-9]+)?) Multi$",
+    "pt": "Quando fizer mais de $1 pontos de letras\n\rx$2 Multi",
+    "contexto": "RefRelicWig.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points for each word played$",
+    "pt": "+$1 Ponto para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Points for each word played$",
+    "pt": "+$1 Pontos para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier for each word played$",
+    "pt": "+$1 Multi para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Multi for each word played$",
+    "pt": "+$1 Multi para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Cash for each word played$",
+    "pt": "+$1 Dinheiro para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns for each word played$",
+    "pt": "+$1 Turno para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Turns for each word played$",
+    "pt": "+$1 Turnos para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards for each word played$",
+    "pt": "+$1 Descarte para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^\\+(\\d+) Discards for each word played$",
+    "pt": "+$1 Descartes para cada palavra jogada",
+    "contexto": "RefRelicWordBonus.GetToolTipText"
+  },
+  {
+    "en": "^Gives you x([0-9]+(?:[.,][0-9]+)?) Multi when this tile is held in your rack\\n\\rCan't be played or discarded$",
+    "pt": "Dá x$1 Multi enquanto esta peça estiver no seu suporte\n\rNão pode ser jogada nem descartada",
+    "contexto": "RefStampFist.GetToolTip"
+  },
+  {
+    "en": "^Gives you x([0-9]+(?:[.,][0-9]+)?) Multi when this tile is held in your rack$",
+    "pt": "Dá x$1 Multi enquanto esta peça estiver no seu suporte",
+    "contexto": "RefStampHand.GetToolTip"
+  },
+  {
+    "en": "^Gives you x([0-9]+(?:[.,][0-9]+)?) Multi when you play this tile\\n\\rOnce played cannot be moved for the rest of the run\\n\\rAt the end of the match turns adjacent tiles into Riveted tiles$",
+    "pt": "Dá x$1 Multi ao jogar esta peça\n\rUma vez jogada, não pode ser movida pelo resto do torneio\n\rNo fim da partida, transforma peças adjacentes em peças rebitadas",
+    "contexto": "RefStampWelder.GetToolTip"
+  },
+  {
+    "en": "^Gives you x([0-9]+(?:[.,][0-9]+)?) Multi when you play this tile\\n\\rOnce played cannot be moved for the rest of the run$",
+    "pt": "Dá x$1 Multi ao jogar esta peça\n\rUma vez jogada, não pode ser movida pelo resto do torneio",
+    "contexto": "RefStampRiveted.GetToolTip"
+  },
+  {
+    "en": "^Retrigger each adjacent tile\\nMax (\\d+) per word$",
+    "pt": "Reativa cada peça adjacente\nMáx. $1 por palavra",
+    "contexto": "RefStampTrigger.GetToolTip"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Ponto ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Ponto ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Pontos ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Pontos ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Multi ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Multi ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Multi ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Multi ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Dinheiro ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Dinheiro ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Turno ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Turno ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Turnos ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Turnos ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Descarte ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Descarte ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play here\\n Max: (1)(?![0-9]|[.,][0-9]) times per match$",
+    "pt": "+$1 Descartes ao jogar aqui\n Máx.: $2 vez por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play here\\n Max: (\\d+) times per match$",
+    "pt": "+$1 Descartes ao jogar aqui\n Máx.: $2 vezes por partida",
+    "contexto": "RefStickerBonus.GetToolTip (com limite)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points when you play here$",
+    "pt": "+$1 Ponto ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) Points when you play here$",
+    "pt": "+$1 Pontos ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier when you play here$",
+    "pt": "+$1 Multi ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) Multi when you play here$",
+    "pt": "+$1 Multi ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) Cash when you play here$",
+    "pt": "+$1 Dinheiro ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns when you play here$",
+    "pt": "+$1 Turno ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) Turns when you play here$",
+    "pt": "+$1 Turnos ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards when you play here$",
+    "pt": "+$1 Descarte ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) Discards when you play here$",
+    "pt": "+$1 Descartes ao jogar aqui",
+    "contexto": "RefStickerBonus.GetToolTip"
+  },
+  {
+    "en": "^\\+(\\d+) (.+) when you play here$",
+    "pt": "+$1 $2 ao jogar aqui",
+    "contexto": "RefStickerBadge.GetToolTip"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi, increases by 0\\.2 each time triggered$",
+    "pt": "x$1 Multi, aumenta em 0,2 a cada ativação",
+    "contexto": "RefStickerGrowth.GetToolTip (Fertiliser)"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi, increases by 0\\.1 each time triggered$",
+    "pt": "x$1 Multi, aumenta em 0,1 a cada ativação",
+    "contexto": "RefStickerGrowth.GetToolTip"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multi, when word played in matching direction$",
+    "pt": "x$1 Multi quando a palavra for jogada na direção indicada",
+    "contexto": "RefStickerOneWay.GetToolTip"
+  },
+  {
+    "en": "^When you play here get these badges:\\n([\\s\\S]+)$",
+    "pt": "Ao jogar aqui, ganhe estas insígnias:\n$1",
+    "contexto": "RefStickerMultiBadge.GetToolTip"
+  },
+  {
+    "en": "^Have more than (1)(?![0-9]|[.,][0-9]) badges$",
+    "pt": "Tenha mais de $1 insígnia",
+    "contexto": "RefUnlockBadges.UnlockDescription"
+  },
+  {
+    "en": "^Have more than (\\d+) badges$",
+    "pt": "Tenha mais de $1 insígnias",
+    "contexto": "RefUnlockBadges.UnlockDescription"
+  },
+  {
+    "en": "^You beat (.+)!$",
+    "pt": "Você venceu $1!",
+    "contexto": "RefUnlockBeatBoard / RefUnlockBeatDifficulty"
+  },
+  {
+    "en": "^Score (.+) or more bingos in a single match$",
+    "pt": "Faça $1 ou mais bingos em uma única partida",
+    "contexto": "RefUnlockBingos.UnlockDescription"
+  },
+  {
+    "en": "^Buy more than (\\d+) blueprints in a single run$",
+    "pt": "Compre mais de $1 projetos em um único torneio",
+    "contexto": "RefUnlockBlueprintsBought.UnlockDescription"
+  },
+  {
+    "en": "^Activate more than (\\d+) boons in a single run$",
+    "pt": "Ative mais de $1 dádivas em um único torneio",
+    "contexto": "RefUnlockBoonsActivated.UnlockDescription"
+  },
+  {
+    "en": "^Have more than (\\d+) cash$",
+    "pt": "Tenha mais de $1 de dinheiro",
+    "contexto": "RefUnlockCash.UnlockDescription"
+  },
+  {
+    "en": "^Score more than (1)(?![0-9]|[.,][0-9]) Million in a single match$",
+    "pt": "Faça mais de $1 Milhão de pontos em uma única partida",
+    "contexto": "RefUnlockMatchScore.UnlockDescription (Million)"
+  },
+  {
+    "en": "^Score more than ([0-9.,]+) Million in a single match$",
+    "pt": "Faça mais de $1 Milhões de pontos em uma única partida",
+    "contexto": "RefUnlockMatchScore.UnlockDescription (Million)"
+  },
+  {
+    "en": "^Score more than (.+) in a single match$",
+    "pt": "Faça mais de $1 pontos em uma única partida",
+    "contexto": "RefUnlockMatchScore.UnlockDescription"
+  },
+  {
+    "en": "^Have more than (1)(?![0-9]|[.,][0-9]) tiles in your rack$",
+    "pt": "Tenha mais de $1 peça no suporte",
+    "contexto": "RefUnlockRackSize.UnlockDescription"
+  },
+  {
+    "en": "^Have more than (\\d+) tiles in your rack$",
+    "pt": "Tenha mais de $1 peças no suporte",
+    "contexto": "RefUnlockRackSize.UnlockDescription"
+  },
+  {
+    "en": "^Buy more than (\\d+) relics in a single run$",
+    "pt": "Compre mais de $1 relíquias em um único torneio",
+    "contexto": "RefUnlockRelicsBought.UnlockDescription"
+  },
+  {
+    "en": "^Have more than (1)(?![0-9]|[.,][0-9]) stamped tiles$",
+    "pt": "Tenha mais de $1 peça carimbadas",
+    "contexto": "RefUnlockStampedTiles.UnlockDescription"
+  },
+  {
+    "en": "^Have more than (\\d+) stamped tiles$",
+    "pt": "Tenha mais de $1 peças carimbadas",
+    "contexto": "RefUnlockStampedTiles.UnlockDescription"
+  },
+  {
+    "en": "^Add more than (1)(?![0-9]|[.,][0-9]) permanently stickered squares$",
+    "pt": "Adicione mais de $1 casa com adesivo permanente",
+    "contexto": "RefUnlockStickeredSquares.UnlockDescription"
+  },
+  {
+    "en": "^Add more than (\\d+) permanently stickered squares$",
+    "pt": "Adicione mais de $1 casas com adesivo permanente",
+    "contexto": "RefUnlockStickeredSquares.UnlockDescription"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "+$1 Ponto",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(\\d+) Points$",
+    "pt": "+$1 Pontos",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(\\d+) Multiplier$",
+    "pt": "+$1 Multi",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(\\d+) Cash$",
+    "pt": "+$1 Dinheiro",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "+$1 Turno",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(\\d+) Turns$",
+    "pt": "+$1 Turnos",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "+$1 Descarte",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^\\+(\\d+) Discards$",
+    "pt": "+$1 Descartes",
+    "contexto": "RefRelicPlayBonus / RefStampScore / RefHonourScore / RefRelicLetterMon (OmegaMon)"
+  },
+  {
+    "en": "^x(1)(?![0-9]|[.,][0-9]) Points$",
+    "pt": "x$1 Ponto",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Points$",
+    "pt": "x$1 Pontos",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Multiplier$",
+    "pt": "x$1 Multi",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Cash$",
+    "pt": "x$1 Dinheiro",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x(1)(?![0-9]|[.,][0-9]) Turns$",
+    "pt": "x$1 Turno",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Turns$",
+    "pt": "x$1 Turnos",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x(1)(?![0-9]|[.,][0-9]) Discards$",
+    "pt": "x$1 Descarte",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  },
+  {
+    "en": "^x([0-9]+(?:[.,][0-9]+)?) Discards$",
+    "pt": "x$1 Descartes",
+    "contexto": "RefRelicPlayMultiplyBonus / RefHonourMultiMulti / RefStickerPincer"
+  }
+]

@@ -1,0 +1,27 @@
+OMG WORDS EM PORTUGUÊS DO BRASIL
+
+INSTALAR (Windows)
+1. Feche o jogo.
+2. Na Steam: clique com o botão direito em OMG Words > Gerenciar > Explorar arquivos locais.
+3. Extraia TODO o conteúdo deste zip nessa pasta, a mesma onde está "OMG Words.exe".
+4. Abra o jogo pela Steam.
+
+Nenhum arquivo original do jogo é substituído. A primeira abertura pode demorar um pouco mais.
+
+LINUX E STEAM DECK (Proton)
+Faça o mesmo e, na Steam, em Propriedades > Geral > Opções de inicialização, cole:
+WINEDLLOVERRIDES="winhttp=n,b" %command%
+
+ATUALIZAR
+Extraia o zip novo por cima e aceite substituir.
+
+DESINSTALAR
+Apague a pasta BepInEx e os arquivos winhttp.dll, doorstop_config.ini, .doorstop_version,
+changelog.txt e LEIA-ME-PTBR.txt. Se você usa outros mods, apague só BepInEx/plugins/OmgWordsPtBr.
+
+AVISOS
+A tradução troca o dicionário e as letras. Termine a partida em andamento antes de instalar.
+O mod guarda cópias dos seus saves em backups_mod_ptbr, na pasta de saves do jogo.
+
+Licenças: BepInEx/plugins/OmgWordsPtBr/licencas
+Código e problemas: https://github.com/diegoamrg4123/omgwords-traducao-ptbr
