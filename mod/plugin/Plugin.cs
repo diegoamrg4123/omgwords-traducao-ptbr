@@ -13,7 +13,7 @@ namespace OmgWordsPtBr
     {
         public const string PluginGuid = "com.diego.omgwords.ptbr";
         public const string PluginName = "OMG Words PT-BR";
-        public const string PluginVersion = "0.3.1";
+        public const string PluginVersion = "0.3.2";
 
         public static ManualLogSource Log { get; private set; }
         public static ConfigMod Configuracao { get; private set; }

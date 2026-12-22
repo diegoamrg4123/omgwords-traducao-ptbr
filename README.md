@@ -15,7 +15,7 @@ Tradução não oficial de [OMG Words](https://store.steampowered.com/app/288408
 
 ## Instalar
 
-1. Baixe **`OmgWords-PTBR-Completo-0.3.1.zip`** na [página de downloads](https://github.com/diegoamrg4123/omgwords-traducao-ptbr/releases/latest).
+1. Baixe **`OmgWords-PTBR-Completo-0.3.2.zip`** na [página de downloads](https://github.com/diegoamrg4123/omgwords-traducao-ptbr/releases/latest).
 2. Com o jogo fechado, abra a pasta dele: na Steam, botão direito em OMG Words > **Gerenciar > Explorar arquivos locais**.
 3. Extraia todo o conteúdo do zip nessa pasta, ao lado de `OMG Words.exe`.
 4. Abra o jogo pela Steam.
@@ -28,7 +28,7 @@ Nenhum arquivo original é substituído. O zip já traz o [BepInEx](https://gith
 WINEDLLOVERRIDES="winhttp=n,b" %command%
 ```
 
-**Já usa BepInEx 5?** Baixe `OmgWordsPtBr-0.3.1.zip` e extraia em `BepInEx/plugins`.
+**Já usa BepInEx 5?** Baixe `OmgWordsPtBr-0.3.2.zip` e extraia em `BepInEx/plugins`.
 
 **Atualizar:** extraia o zip novo por cima. **Desinstalar:** apague a pasta `BepInEx` e os arquivos `winhttp.dll`, `doorstop_config.ini`, `.doorstop_version`, `changelog.txt` e `LEIA-ME-PTBR.txt`. Se usa outros mods, apague só `BepInEx/plugins/OmgWordsPtBr`.
 

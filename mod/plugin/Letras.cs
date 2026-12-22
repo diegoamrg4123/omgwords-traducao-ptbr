@@ -1305,6 +1305,8 @@ namespace OmgWordsPtBr
                     TraducaoMod.Motor?.MarcarComoTraduzido(substituido);
                     comp.text = substituido;
                 }
+
+                AutoAjusteMod.Avaliar(comp);
             }
         }
     }
